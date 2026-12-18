@@ -3,8 +3,75 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Go Uzbekistan — O'zbekiston Bo'ylab Unutilmas Sayohatlar</title>
-  <meta name="description" content="Ipak yo'lining afsonaviy shaharlariga 2 kunlik eksklyuziv turlar va individual marshrutlar." />
+  <title>Go Uzbekistan — Samarqand, Buxoro, Xiva va Farg'ona Vodiysiga 2 Kunlik Turlar</title>
+  <meta name="description" content="O'zbekiston bo'ylab Samarqand, Buxoro, Xiva va Farg'ona vodiysiga 2 kunlik eksklyuziv turlar, Afrosiyob poyezdi va shaxsiy transferlar. Oldindan to'lovsiz bron va 24 soat oldin bepul bekor qilish." />
+  <meta name="keywords" content="Go Uzbekistan, O'zbekiston turlari, Samarqand 2 kunlik tur, Buxoro tur, Xiva Ichan Qal'a, Farg'ona vodiysi tur, Ipak yo'li sayohatlari, oldindan to'lovsiz bron, Afrosiyob turlari" />
+
+  <!-- Google SEO: FAQPage Strukturalashtirilgan Ma'lumotlari (JSON-LD Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O'zbekistonga sayohat qilish uchun viza kerakmi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "90 dan ortiq davlat fuqarolari O'zbekistonga 30 kungacha vizasiz kirishi mumkin. Qolgan davlat fuqarolari esa rasmiy e-visa.gov.uz portali orqali 2–3 ish kunida elektron viza rasmiylashtira oladi. Zarurat bo'lsa, viza taklifnomasi (LOI) bo'yicha yordam beramiz."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O'zbekistonga sayohat qilish uchun eng qulay fasl qaysi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Eng ideal vaqt — bahor (mart–may) va kuz (sentabr–noyabr) oylari, chunki ob-havo iliq va sayr uchun juda qulay. Yoz oylari issiqroq, qishda esa tarixiy shaharlar tinch va odam kamroq muhitda bo'ladi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Turni oldindan to'lovsiz bron qilish va bepul bekor qilish mumkinmi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ha! 'Reserve Now & Pay Later' (0% Prepayment) tizimi orqali turni oldindan to'lovsiz band qilishingiz mumkin. Rejalaringiz o'zgarsa, sayohat boshlanishidan kamida 24 soat oldin bepul va jarimasiz bekor qilish imkoniyati mavjud."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O'zbekistonda to'lovlar qanday amalga oshiriladi — Visa/Mastercard ishlaydimi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mehmonxonalar, yirik restoranlar va bankomatlarda Visa va Mastercard kartalari ishlaydi, biroq bozorlar va kichik do'konlar uchun naqd pul (so'm) qulayroq. Tur to'lovini esa kelganingizdan so'ng naqd yoki karta orqali amalga oshirishingiz mumkin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Shaharlararo qatnovlar va 'Afrosiyob' poyezd chiptalari qanday tashkil etiladi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Samarqand, Buxoro va Xivaga tezyurar Afrosiyob poyezdlari, ichki aviaqatnovlar hamda shaxsiy komfortabel transferlar tashkil etiladi. Poyezd chiptalari tez tugab qolishi sababli ularni siz uchun oldindan band qilib beramiz."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Tur narxiga nimalar kiradi va dasturni o'zgartirish mumkinmi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Odatda mehmonxona, nonushta, transferlar, professional gid xizmati va dasturdagi obidalarga kirish chiptalari kiritiladi (aniq ro'yxat har bir tur sahifasida ko'rsatilgan). Istalgan 2 kunlik turni sizning xohishingizga ko'ra individual marshrut qilib moslashtiramiz."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O'zbekiston sayohat uchun xavfsizmi va qanday kiyinish tavsiya etiladi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O'zbekiston Markaziy Osiyodagi eng xavfsiz va mehmondo'st davlatlardan biridir — kechki sayrlar ham bemalol va tinch. Shaharlarda erkin kiyinish mumkin, faqat masjid va muqaddas ziyoratgohlarga kirishda yelka va tizzalarni yopuvchi kamtarona kiyim tavsiya etiladi."
+        }
+      }
+    ]
+  }
+  </script>
 
   <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & Cairo (Arab tili uchun) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -73,6 +140,25 @@
       border-bottom: 1px solid rgba(212, 175, 55, 0.22);
     }
 
+    /* Accordion silliq ochilib-yopilish animatsiyasi */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-content-inner {
+      overflow: hidden;
+    }
+    .faq-chevron {
+      transition: transform 0.28s ease;
+    }
+    .faq-item[data-open="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
     /* Yumshoq kirish animatsiyasi */
     @keyframes fadeInUp {
       from {
@@ -133,6 +219,9 @@
           </a>
           <a href="#biz-haqimizda" data-i18n="navAbout" class="nav-link relative py-1 text-sm font-medium text-white/90 hover:text-silk-gold transition-colors after:content-[''] after:absolute after:start-0 after:bottom-0 after:w-full after:h-0.5 after:bg-silk-gold after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left">
             Biz haqimizda
+          </a>
+          <a href="#faq" data-i18n="navFaq" class="nav-link relative py-1 text-sm font-medium text-white/90 hover:text-silk-gold transition-colors after:content-[''] after:absolute after:start-0 after:bottom-0 after:w-full after:h-0.5 after:bg-silk-gold after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left">
+            FAQ
           </a>
         </nav>
 
@@ -209,6 +298,9 @@
         </a>
         <a href="#biz-haqimizda" data-i18n="navAbout" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-silk-teal transition-colors">
           Biz haqimizda
+        </a>
+        <a href="#faq" data-i18n="navFaq" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-silk-teal transition-colors">
+          FAQ
         </a>
         <div class="pt-3 px-2">
           <button
@@ -649,6 +741,43 @@
       </div>
     </section>
 
+    <!-- ===================== 3.5. KO'P SO'RALADIGAN SAVOLLAR (FAQ ACCORDION) ===================== -->
+    <section id="faq" class="relative py-16 sm:py-24 bg-gradient-to-b from-white via-silk-bg to-white border-t border-slate-200/70">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Bo'lim sarlavhasi -->
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span data-i18n="faqBadge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-silk-gold/15 text-silk-goldDark text-xs font-semibold uppercase tracking-wider border border-silk-gold/30">
+            Foydali Ma'lumotlar
+          </span>
+          <h2 data-i18n="faqHeading" class="mt-3 font-serif text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+            Eng Ko'p So'raladigan Savollar
+          </h2>
+          <p data-i18n="faqSubtitle" class="mt-3 text-sm sm:text-base text-slate-600">
+            Sayohatchilar tomonidan viza, mavsum, to'lov, poyezd chiptalari va xavfsizlik bo'yicha eng ko'p beriladigan savollarga javoblar.
+          </p>
+        </div>
+
+        <!-- Accordion ro'yxati (JS orqali boshqariladi) -->
+        <div id="faq-accordion" class="space-y-3.5"></div>
+
+        <!-- Pastki tezkor chaqiriq -->
+        <div class="mt-8 p-5 rounded-2xl bg-gradient-to-r from-silk-teal/10 via-silk-sapphire/5 to-silk-gold/10 border border-silk-teal/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-start">
+          <div>
+            <p data-i18n="faqStillHaveTitle" class="font-serif text-base font-bold text-slate-900">Boshqa savolingiz bormi?</p>
+            <p data-i18n="faqStillHaveDesc" class="text-xs sm:text-sm text-slate-600 mt-0.5">24/7 mutaxassislarimiz sizga mamnuniyat bilan yordam berishadi.</p>
+          </div>
+          <a
+            href="#boglanish"
+            data-i18n="faqAskBtn"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-silk-teal to-silk-sapphire text-white text-xs sm:text-sm font-semibold shadow-sm hover:shadow-md transition-all shrink-0"
+          >
+            Savol berish / Bron qilish
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== 4. BRON QILISH VA BOG'LANISH FORMASI ===================== -->
     <section id="boglanish" class="relative py-16 sm:py-24 bg-white border-t border-slate-200/70 overflow-hidden">
       <!-- Dekorativ fon urg'usi -->
@@ -905,6 +1034,7 @@
             <li><a href="#kafolatlar" data-i18n="navGuarantees" class="hover:text-silk-gold transition-colors">Kafolatlar</a></li>
             <li><a href="#turlar" data-i18n="footerToursLink" class="hover:text-silk-gold transition-colors">2 Kunlik Turlar</a></li>
             <li><a href="#transport" data-i18n="transportBadge" class="hover:text-silk-gold transition-colors">Transport va Qulayliklar</a></li>
+            <li><a href="#faq" data-i18n="footerFaqLink" class="hover:text-silk-gold transition-colors">FAQ (Ko'p so'raladigan savollar)</a></li>
             <li><a href="#boglanish" data-i18n="footerBookLink" class="hover:text-silk-gold transition-colors">Bron qilish</a></li>
           </ul>
         </div>
@@ -1117,14 +1247,15 @@
       // 1. Uch tilli tarjima lug'ati (UZ / EN / AR)
       const I18N = {
         uz: {
-          pageTitle: "Go Uzbekistan — O'zbekiston Bo'ylab Unutilmas Sayohatlar",
-          pageDesc: "Ipak yo'lining afsonaviy shaharlariga 2 kunlik eksklyuziv turlar va individual marshrutlar.",
+          pageTitle: "Go Uzbekistan — Samarqand, Buxoro, Xiva va Farg'ona Vodiysiga 2 Kunlik Turlar",
+          pageDesc: "O'zbekiston bo'ylab Samarqand, Buxoro, Xiva va Farg'ona vodiysiga 2 kunlik eksklyuziv turlar, Afrosiyob poyezdi va shaxsiy transferlar. Oldindan to'lovsiz bron va 24 soat oldin bepul bekor qilish.",
           brandSubtitle: "Silk Road Travel",
           langLabel: "Til",
           navHome: "Bosh sahifa",
           navTours: "Turlar",
           navGuarantees: "Kafolatlar",
           navAbout: "Biz haqimizda",
+          navFaq: "FAQ",
           navContactBtn: "Bog'lanish",
           heroBadge: "Buyuk Ipak Yo'li Merosi • Eksklyuziv Sayohatlar",
           heroTitle1: "O'zbekiston Bo'ylab",
@@ -1216,7 +1347,44 @@
           footerDesc: "O'zbekistonning afsonaviy shaharlari — Samarqand, Buxoro, Xiva va Farg'ona vodiysiga 2 kunlik eksklyuziv turlar va individual sayohatlar tashkilotchisi.",
           footerLinksTitle: "Tezkor havolalar",
           footerToursLink: "2 Kunlik Turlar",
+          footerFaqLink: "FAQ (Ko'p so'raladigan savollar)",
           footerBookLink: "Bron qilish",
+          faqBadge: "Foydali Ma'lumotlar",
+          faqHeading: "Eng Ko'p So'raladigan Savollar",
+          faqSubtitle: "Sayohatchilar tomonidan viza, mavsum, to'lov, poyezd chiptalari va xavfsizlik bo'yicha eng ko'p beriladigan savollarga javoblar.",
+          faqStillHaveTitle: "Boshqa savolingiz bormi?",
+          faqStillHaveDesc: "24/7 mutaxassislarimiz sizga mamnuniyat bilan yordam berishadi.",
+          faqAskBtn: "Savol berish / Bron qilish",
+          faqItems: [
+            {
+              q: "O'zbekistonga sayohat qilish uchun viza kerakmi?",
+              a: "90 dan ortiq davlat fuqarolari O'zbekistonga 30 kungacha vizasiz kirishi mumkin. Qolgan davlat fuqarolari esa rasmiy e-visa.gov.uz portali orqali 2–3 ish kunida elektron viza rasmiylashtira oladi. Zarurat bo'lsa, viza taklifnomasi (LOI) bo'yicha yordam beramiz."
+            },
+            {
+              q: "O'zbekistonga sayohat qilish uchun eng qulay fasl qaysi?",
+              a: "Eng ideal vaqt — bahor (mart–may) va kuz (sentabr–noyabr) oylari, chunki ob-havo iliq va sayr uchun juda qulay. Yoz oylari issiqroq, qishda esa tarixiy shaharlar tinch va odam kamroq muhitda bo'ladi."
+            },
+            {
+              q: "Turni oldindan to'lovsiz bron qilish va bepul bekor qilish mumkinmi?",
+              a: "Ha! 'Reserve Now & Pay Later' (0% Prepayment) tizimi orqali turni oldindan to'lovsiz band qilishingiz mumkin. Rejalaringiz o'zgarsa, sayohat boshlanishidan kamida 24 soat oldin bepul va jarimasiz bekor qilish imkoniyati mavjud."
+            },
+            {
+              q: "O'zbekistonda to'lovlar qanday amalga oshiriladi — Visa/Mastercard ishlaydimi?",
+              a: "Mehmonxonalar, yirik restoranlar va bankomatlarda Visa va Mastercard kartalari ishlaydi, biroq bozorlar va kichik do'konlar uchun naqd pul (so'm) qulayroq. Tur to'lovini esa kelganingizdan so'ng naqd yoki karta orqali amalga oshirishingiz mumkin."
+            },
+            {
+              q: "Shaharlararo qatnovlar va 'Afrosiyob' poyezd chiptalari qanday tashkil etiladi?",
+              a: "Samarqand, Buxoro va Xivaga tezyurar Afrosiyob poyezdlari, ichki aviaqatnovlar hamda shaxsiy komfortabel transferlar tashkil etiladi. Poyezd chiptalari tez tugab qolishi sababli ularni siz uchun oldindan band qilib beramiz."
+            },
+            {
+              q: "Tur narxiga nimalar kiradi va dasturni o'zgartirish mumkinmi?",
+              a: "Odatda mehmonxona, nonushta, transferlar, professional gid xizmati va dasturdagi obidalarga kirish chiptalari kiritiladi (aniq ro'yxat har bir tur sahifasida ko'rsatilgan). Istalgan 2 kunlik turni sizning xohishingizga ko'ra individual marshrut qilib moslashtiramiz."
+            },
+            {
+              q: "O'zbekiston sayohat uchun xavfsizmi va qanday kiyinish tavsiya etiladi?",
+              a: "O'zbekiston Markaziy Osiyodagi eng xavfsiz va mehmondo'st davlatlardan biridir — kechki sayrlar ham bemalol va tinch. Shaharlarda erkin kiyinish mumkin, faqat masjid va muqaddas ziyoratgohlarga kirishda yelka va tizzalarni yopuvchi kamtarona kiyim tavsiya etiladi."
+            }
+          ],
           footerContactTitle: "24/7 Aloqa markazi",
           footerWhatsappLabel: "WhatsApp orqali 24/7 yozish",
           footerCopyright: "© 2026 Go Uzbekistan. Barcha huquqlar himoyalangan.",
@@ -1247,6 +1415,7 @@
           navTours: "Tours",
           navGuarantees: "Guarantees",
           navAbout: "About Us",
+          navFaq: "FAQ",
           navContactBtn: "Contact",
           heroBadge: "Great Silk Road Heritage • Exclusive Tours",
           heroTitle1: "Unforgettable Journeys",
@@ -1338,7 +1507,44 @@
           footerDesc: "Curator of exclusive 2-day tours and private journeys to Uzbekistan's legendary cities — Samarkand, Bukhara, Khiva, and Fergana Valley.",
           footerLinksTitle: "Quick Links",
           footerToursLink: "2-Day Tours",
+          footerFaqLink: "FAQ (Frequently Asked Questions)",
           footerBookLink: "Book Now",
+          faqBadge: "Helpful Information",
+          faqHeading: "Most Frequently Asked Questions",
+          faqSubtitle: "Answers to the top questions travelers ask about visas, best seasons, payments, train tickets, and safety.",
+          faqStillHaveTitle: "Still have questions?",
+          faqStillHaveDesc: "Our 24/7 travel specialists are happy to assist you.",
+          faqAskBtn: "Ask a Question / Book Now",
+          faqItems: [
+            {
+              q: "Do I need a visa to travel to Uzbekistan?",
+              a: "Citizens of over 90 countries enjoy visa-free entry for up to 30 days. Other travelers can easily obtain an e-visa within 2–3 business days via e-visa.gov.uz, and we assist with invitation letters (LOI) if needed."
+            },
+            {
+              q: "What is the best time of year to visit Uzbekistan?",
+              a: "Spring (March–May) and autumn (September–November) offer the most pleasant weather for sightseeing. Summers are warmer, while winter provides a peaceful, crowd-free experience."
+            },
+            {
+              q: "Can I reserve a tour without prepayment and cancel for free?",
+              a: "Yes! Our 'Reserve Now & Pay Later' (0% Prepayment) model lets you book with no advance payment. You can also cancel free of charge at least 24 hours before the trip starts."
+            },
+            {
+              q: "How do payments work in Uzbekistan — are Visa and Mastercard accepted?",
+              a: "Visa and Mastercard work at major hotels, restaurants, and ATMs, while local cash (UZS) is best for bazaars and small shops. Tour payments can be made upon arrival in cash or by card."
+            },
+            {
+              q: "How are intercity transfers and Afrosiyob train tickets arranged?",
+              a: "We arrange high-speed Afrosiyob trains, domestic flights, and private transfers across Samarkand, Bukhara, and Khiva. Because Afrosiyob seats sell out fast, we reserve tickets for you in advance."
+            },
+            {
+              q: "What is included in a tour, and can I customize the itinerary?",
+              a: "Tours typically include hotel stay with breakfast, transfers, a licensed guide, and listed monument entry tickets (exact details are shown on each tour modal). Any 2-day tour can be customized to match your pace and interests."
+            },
+            {
+              q: "Is Uzbekistan safe for tourists, and what is the dress code?",
+              a: "Uzbekistan is one of the safest and most welcoming countries in Central Asia, even for evening walks. Casual clothing is fine in cities, while modest attire covering shoulders and knees is recommended at mosques and shrines."
+            }
+          ],
           footerContactTitle: "24/7 Support Center",
           footerWhatsappLabel: "Message on WhatsApp 24/7",
           footerCopyright: "© 2026 Go Uzbekistan. All rights reserved.",
@@ -1369,6 +1575,7 @@
           navTours: "الجولات",
           navGuarantees: "الضمانات",
           navAbout: "من نحن",
+          navFaq: "الأسئلة الشائعة",
           navContactBtn: "تواصل معنا",
           heroBadge: "تراث طريق الحرير العظيم • جولات حصرية",
           heroTitle1: "رحلات لا تُنسى",
@@ -1460,7 +1667,44 @@
           footerDesc: "منظمو جولات حصرية لمدة يومين ومسارات خاصة في مدن أوزبكستان التاريخية: سمرقند وبخارى وخيوة ووادي فرغانة.",
           footerLinksTitle: "روابط سريعة",
           footerToursLink: "جولات اليومين",
+          footerFaqLink: "الأسئلة الشائعة (FAQ)",
           footerBookLink: "احجز الآن",
+          faqBadge: "معلومات مفيدة",
+          faqHeading: "الأسئلة الأكثر شيوعاً",
+          faqSubtitle: "إجابات عن أكثر الأسئلة شيوعاً حول التأشيرة، أفضل موسم للزيارة، الدفع، تذاكر القطارات، والأمان.",
+          faqStillHaveTitle: "هل لديك سؤال آخر؟",
+          faqStillHaveDesc: "فريقنا متاح على مدار 24/7 لمساعدتك بكل سرور.",
+          faqAskBtn: "اطرح سؤالاً / احجز الآن",
+          faqItems: [
+            {
+              q: "هل أحتاج إلى تأشيرة لزيارة أوزبكستان؟",
+              a: "يتمتع مواطنو أكثر من 90 دولة بدخول بدون تأشيرة لمدة تصل إلى 30 يوماً، كما يمكن للبقية استخراج التأشيرة الإلكترونية بسهولة عبر e-visa.gov.uz خلال 2–3 أيام عمل، ونساعدكم في خطاب الدعوة عند الحاجة."
+            },
+            {
+              q: "ما هو أفضل وقت في السنة لزيارة أوزبكستان؟",
+              a: "أفضل الفصول هي الربيع (مارس–مايو) والخريف (سبتمبر–نوفمبر) حيث يكون الطقس معتدلاً ومثالياً للجولات. الصيف أكثر دفئاً، بينما يوفر الشتاء أجواءً هادئة بعيداً عن الازدحام."
+            },
+            {
+              q: "هل يمكن الحجز بدون دفع مسبق والإلغاء مجاناً؟",
+              a: "نعم! عبر نظام 'احجز الآن وادفع لاحقاً' (0% Prepayment) يمكنك حجز جولتك دون أي دفع مسبق، مع إمكانية الإلغاء المجاني قبل بدء الرحلة بـ 24 ساعة على الأقل."
+            },
+            {
+              q: "كيف تتم المدفوعات في أوزبكستان — هل بطاقات Visa وMastercard مقبولة؟",
+              a: "تعمل بطاقات Visa وMastercard في الفنادق والمطاعم الكبرى وأجهزة الصراف الآلي، بينما يُفضل النقد (السوم الأوزبكي) في الأسواق والمتاجر الصغيرة. يمكنك دفع قيمة الجولة عند الوصول نقداً أو بالبطاقة."
+            },
+            {
+              q: "كيف يتم ترتيب المواصلات وتذاكر قطار أفروسياب السريع؟",
+              a: "نرتب قطارات أفروسياب السريعة والرحلات الجوية الداخلية والنقل الخاص بين سمرقند وبخارى وخيوة. وبسبب سرعة نفاد تذاكر القطار، نقوم بحجزها لك مسبقاً."
+            },
+            {
+              q: "ماذا يشمل سعر الجولة وهل يمكن تعديل البرنامج؟",
+              a: "تشمل الجولات عادةً الإقامة الفندقية مع الإفطار، التنقلات، مرشداً مرخصاً، وتذاكر دخول المعالم المحددة. كما يمكننا تخصيص أي جولة لمدة يومين لتناسب اهتماماتك ووقتك."
+            },
+            {
+              q: "هل أوزبكستان آمنة للسياح وما قواعد اللباس الموصى بها؟",
+              a: "تُعد أوزبكستان من أكثر دول آسيا الوسطى أماناً وترحيباً بالزوار حتى في المساء. الملابس العادية مناسبة في المدن، مع تفضيل الملابس المحتشمة التي تغطي الكتفين والركبتين عند زيارة المساجد والمزارات."
+            }
+          ],
           footerContactTitle: "مركز التواصل 24/7",
           footerWhatsappLabel: "راسلنا عبر واتساب 24/7",
           footerCopyright: "© 2026 Go Uzbekistan. جميع الحقوق محفوظة.",
@@ -1769,6 +2013,7 @@
       const toursGrid = document.getElementById('tours-grid');
       const toursCountText = document.getElementById('tours-count-text');
       const resetFilterBtn = document.getElementById('reset-filter-btn');
+      const faqAccordion = document.getElementById('faq-accordion');
 
       const tourModal = document.getElementById('tour-modal');
       const closeTourModalBtn = document.getElementById('close-tour-modal');
@@ -2092,6 +2337,65 @@
         }
       }
 
+      let activeFaqIndex = 0;
+
+      function renderFaq() {
+        if (!faqAccordion) return;
+        const items = I18N[currentLang]?.faqItems || I18N.uz.faqItems;
+
+        faqAccordion.innerHTML = items
+          .map((item, idx) => {
+            const isOpen = activeFaqIndex === idx;
+            return `
+              <div
+                class="faq-item bg-white rounded-2xl border ${isOpen ? 'border-silk-gold/60 shadow-md' : 'border-slate-200/90 shadow-sm'} hover:border-silk-gold/50 transition-all duration-300"
+                data-faq-index="${idx}"
+                data-open="${isOpen}"
+              >
+                <button
+                  type="button"
+                  class="faq-toggle w-full px-5 py-4 sm:px-6 sm:py-5 flex items-center justify-between gap-4 text-start focus:outline-none focus-visible:ring-2 focus-visible:ring-silk-teal rounded-2xl"
+                  aria-expanded="${isOpen}"
+                  aria-controls="faq-panel-${idx}"
+                >
+                  <span class="flex items-center gap-3.5">
+                    <span class="w-7 h-7 rounded-lg ${isOpen ? 'bg-gradient-to-br from-silk-teal to-silk-sapphire text-white' : 'bg-silk-teal/10 text-silk-teal'} text-xs font-bold flex items-center justify-center shrink-0 transition-colors">
+                      0${idx + 1}
+                    </span>
+                    <span class="font-serif text-base sm:text-lg font-bold ${isOpen ? 'text-silk-tealDark' : 'text-slate-900'} transition-colors">
+                      ${escapeHtml(item.q)}
+                    </span>
+                  </span>
+                  <span class="w-8 h-8 rounded-full bg-slate-100 text-silk-teal flex items-center justify-center shrink-0">
+                    <svg class="faq-chevron w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                    </svg>
+                  </span>
+                </button>
+                <div id="faq-panel-${idx}" class="faq-content">
+                  <div class="faq-content-inner">
+                    <div class="px-5 pb-5 sm:px-6 sm:pb-6 ps-14 sm:ps-16 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
+                      ${escapeHtml(item.a)}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+      }
+
+      if (faqAccordion) {
+        faqAccordion.addEventListener('click', (event) => {
+          const toggleBtn = event.target.closest('.faq-toggle');
+          if (!toggleBtn) return;
+          const itemEl = toggleBtn.closest('.faq-item');
+          const clickedIdx = Number(itemEl?.dataset.faqIndex);
+          activeFaqIndex = activeFaqIndex === clickedIdx ? -1 : clickedIdx;
+          renderFaq();
+        });
+      }
+
       // 5. Tilni qo'llash (UZ / EN / AR + RTL/LTR)
       function applyLanguage(lang) {
         if (!I18N[lang]) lang = 'uz';
@@ -2122,6 +2426,7 @@
 
         updateHeaderOnScroll();
         updateDirectContactLinks();
+        renderFaq();
 
         if (allTours.length > 0) {
           renderTours(currentFilterCity);
