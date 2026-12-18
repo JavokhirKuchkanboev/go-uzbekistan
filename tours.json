@@ -1,0 +1,985 @@
+[
+  {
+    "id": "samarqand-2-kun",
+    "destination": "Samarqand",
+    "rating": 4.9,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Registan_square_Samarkand.jpg?width=1000",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "status": {
+        "uz": "Narxi kiritilmoqda",
+        "en": "Price coming soon",
+        "ar": "السعر قريباً"
+      }
+    },
+    "translations": {
+      "uz": {
+        "title": "Samarqand 2 kunlik tur",
+        "destinationLabel": "Samarqand",
+        "duration": "2 kun / 1 kecha",
+        "description": "Registon maydoni, Go'ri Amir maqbarasi, Shohizinda majmuasi va Konigil qog'oz ustaxonasiga unutilmas sayohat.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "1-kun: Buyuk Temuriylar poytaxti bo'ylab sayohat",
+            "schedule": [
+              {
+                "time": "08:00",
+                "activity": "Toshkentdan tezyurar Afrosiyob poyezdida jo'nash",
+                "details": "Vokzalda kutib olish va qulay vagonlarda Samarqandga yo'l olish."
+              },
+              {
+                "time": "10:30",
+                "activity": "Go'ri Amir maqbarasi va Ruhobod",
+                "details": "Amir Temur va temuriylar sulolasining muazzam maqbarasi bilan tanishuv."
+              },
+              {
+                "time": "13:00",
+                "activity": "Milliy tushlik (Samarqand oshi)",
+                "details": "An'anaviy milliy taomlar markazida tushlik va dam olish."
+              },
+              {
+                "time": "14:30",
+                "activity": "Registon maydoni",
+                "details": "Ulug'bek, Sherdor va Tillakori madrasalarining tarixiy ekskursiyasi."
+              },
+              {
+                "time": "17:30",
+                "activity": "Bibixonim masjidi va Siyob bozori",
+                "details": "Qadimiy sharq bozori muhiti, non va quruq mevalar bilan tanishuv."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "2-kun: Muqaddas qadamjolar va qadimiy hunarmandchilik",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "Shohizinda me'moriy majmuasi",
+                "details": "Moviy koshinli maqbaralar ko'chasi bo'ylab gid hamrohligida sayr."
+              },
+              {
+                "time": "11:00",
+                "activity": "Mirzo Ulug'bek rasadxonasi",
+                "details": "XV asr astronomiya mo'jizasi va muzey eksponatlarini tomosha qilish."
+              },
+              {
+                "time": "13:30",
+                "activity": "Konigil qog'oz ustaxonasi va tushlik",
+                "details": "Tut daraxti po'stlog'idan qadimiy usulda Samarqand qog'ozi tayyorlash jarayoni."
+              },
+              {
+                "time": "17:00",
+                "activity": "Vokzalga kuzatish va qaytish",
+                "details": "Afrosiyob poyezdida Toshkentga qaytish."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Toshkent – Samarqand – Toshkent tezyurar poyezd chiptalari",
+          "4 yulduzli butik-mehmonxonada 1 kecha tunash va nonushta",
+          "Professional litsenziyalangan gid xizmati",
+          "Shahar ichidagi barcha komfortabel transport xizmatlari",
+          "Tarixiy obidalarga kirish chiptalari"
+        ],
+        "excluded": [
+          "Tushlik va kechki ovqatlar",
+          "Shaxsiy xaridlar va suvenirlar",
+          "Foto va video suratga olish uchun qo'shimcha to'lovlar"
+        ]
+      },
+      "en": {
+        "title": "Samarkand 2-Day Tour",
+        "destinationLabel": "Samarkand",
+        "duration": "2 days / 1 night",
+        "description": "An unforgettable journey to Registan Square, Gur-e-Amir Mausoleum, Shah-i-Zinda necropolis, and Konigil paper mill.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "Day 1: Exploring the Timurid Capital",
+            "schedule": [
+              {
+                "time": "08:00",
+                "activity": "Departure from Tashkent on Afrosiyob high-speed train",
+                "details": "Station meet-and-greet and comfortable high-speed rail journey to Samarkand."
+              },
+              {
+                "time": "10:30",
+                "activity": "Gur-e-Amir Mausoleum & Ruhobod",
+                "details": "Guided visit to the majestic resting place of Amir Temur and his dynasty."
+              },
+              {
+                "time": "13:00",
+                "activity": "Traditional Lunch (Samarkand Plov)",
+                "details": "Authentic Uzbek culinary experience at a renowned local restaurant."
+              },
+              {
+                "time": "14:30",
+                "activity": "Registan Square",
+                "details": "In-depth tour of Ulugh Beg, Sher-Dor, and Tilya-Kori Madrasahs."
+              },
+              {
+                "time": "17:30",
+                "activity": "Bibi-Khanym Mosque & Siyob Bazaar",
+                "details": "Stroll through the vibrant ancient market known for fresh bread, spices, and dried fruits."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "Day 2: Sacred Shrines & Ancient Crafts",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "Shah-i-Zinda Ensemble",
+                "details": "Guided walk along the avenue of turquoise-tiled medieval mausoleums."
+              },
+              {
+                "time": "11:00",
+                "activity": "Ulugh Beg Observatory",
+                "details": "Discover the 15th-century astronomical marvel and its museum."
+              },
+              {
+                "time": "13:30",
+                "activity": "Konigil Silk Paper Workshop & Lunch",
+                "details": "Watch artisans craft traditional Samarkand paper from mulberry bark."
+              },
+              {
+                "time": "17:00",
+                "activity": "Transfer to Station & Return",
+                "details": "Evening Afrosiyob high-speed train back to Tashkent."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Round-trip Tashkent – Samarkand Afrosiyob high-speed train tickets",
+          "1 night in a 4-star boutique hotel with breakfast",
+          "Licensed English/Russian/Uzbek-speaking tour guide",
+          "All comfortable air-conditioned city transfers",
+          "Entrance fees to all monuments in the itinerary"
+        ],
+        "excluded": [
+          "Lunches and dinners",
+          "Personal expenses and souvenirs",
+          "Optional photo/video camera fees at monuments"
+        ]
+      },
+      "ar": {
+        "title": "جولة سمرقند لمدة يومين",
+        "destinationLabel": "سمرقند",
+        "duration": "يومان / ليلة واحدة",
+        "description": "رحلة لا تُنسى إلى ساحة ريجستان وضريح غور أمير ومجمع شاه زنده وورشة صناعة الورق في كونيغيل.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "اليوم الأول: استكشاف عاصمة الدولة التيمورية",
+            "schedule": [
+              {
+                "time": "08:00",
+                "activity": "المغادرة من طشقند على قطار أفروسياب السريع",
+                "details": "استقبال في المحطة ورحلة مريحة بالقطار السريع إلى سمرقند."
+              },
+              {
+                "time": "10:30",
+                "activity": "ضريح غور أمير وروح آباد",
+                "details": "جولة إرشادية في الضريح المهيب للأمير تيمور وسلالته."
+              },
+              {
+                "time": "13:00",
+                "activity": "غداء تقليدي (بيلاف سمرقند)",
+                "details": "تجربة المطبخ الأوزبكي الأصيل في مطعم محلي تقليدي."
+              },
+              {
+                "time": "14:30",
+                "activity": "ساحة ريجستان",
+                "details": "جولة تاريخية في مدارس أولوغ بيك وشير دور وتيلا كوري."
+              },
+              {
+                "time": "17:30",
+                "activity": "مسجد بيبي خانوم وسوق سيوب",
+                "details": "جولة في السوق الشرقي العريق المشهور بالخبز والتوابل والفواكه المجففة."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "اليوم الثاني: الأضرحة المقدسة والحرف التقليدية",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "مجمع شاه زنده المعماري",
+                "details": "جولة سير برفقة المرشد بين الأضرحة المزينة بالفسيفساء الفيروزية."
+              },
+              {
+                "time": "11:00",
+                "activity": "مرصد أولوغ بيك الفلكي",
+                "details": "استكشاف أعجوبة علم الفلك من القرن الخامس عشر ومتحفها."
+              },
+              {
+                "time": "13:30",
+                "activity": "ورشة ورق كونيغيل والغداء",
+                "details": "مشاهدة صناعة ورق سمرقند التقليدي من لحاء شجر التوت."
+              },
+              {
+                "time": "17:00",
+                "activity": "التوصيل إلى المحطة والعودة",
+                "details": "العودة إلى طشقند على متن قطار أفروسياب السريع."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "تذاكر القطار السريع أفروسياب ذهاباً وإياباً (طشقند – سمرقند)",
+          "إقامة ليلة واحدة في فندق بوتيك 4 نجوم مع وجبة الإفطار",
+          "مرشد سياحي محترف ومعتمد",
+          "جميع التنقلات المريحة المكيفة داخل المدينة",
+          "تذاكر الدخول إلى جميع المعالم التاريخية"
+        ],
+        "excluded": [
+          "وجبات الغداء والعشاء",
+          "المصاريف الشخصية والهدايا التذكارية",
+          "رسوم التصوير الإضافية في بعض المعالم"
+        ]
+      }
+    }
+  },
+  {
+    "id": "buxoro-2-kun",
+    "destination": "Buxoro",
+    "rating": 4.9,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalyan_Minaret,_Bukhara_(%D0%9C%D0%B8%D0%BD%D0%B0%D1%80%D0%B5%D1%82_%D0%9A%D0%B0%D0%BB%D1%8F%D0%BD_%D0%B2_%D0%91%D1%83%D1%85%D0%B0%D1%80%D0%B5,_Minorai_Kalon).jpg?width=1000",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "status": {
+        "uz": "Narxi kiritilmoqda",
+        "en": "Price coming soon",
+        "ar": "السعر قريباً"
+      }
+    },
+    "translations": {
+      "uz": {
+        "title": "Buxoro 2 kunlik tur",
+        "destinationLabel": "Buxoro",
+        "duration": "2 kun / 1 kecha",
+        "description": "Poi Kalon ansambli, Ark qal'asi, Labi Hovuz majmuasi va Sitorai Mohi Xosa yozgi saroyi bo'ylab sayohat.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "1-kun: Buxoroyi Sharifning tarixiy markazi",
+            "schedule": [
+              {
+                "time": "09:30",
+                "activity": "Buxoroga yetib kelish va mehmonxonaga joylashish",
+                "details": "Vokzal/aeroportdan kutib olish va qisqa hordiq."
+              },
+              {
+                "time": "11:00",
+                "activity": "Labi Hovuz majmuasi va Toqi Sarrofon",
+                "details": "Nodir Devonbegi madrasasi, Xo'ja Nasriddin haykali va qadimiy savdo gumbazlari."
+              },
+              {
+                "time": "13:30",
+                "activity": "Milliy restoranlarda tushlik",
+                "details": "Buxorocha oshi sofi va tandir kabob taomlari."
+              },
+              {
+                "time": "15:00",
+                "activity": "Poi Kalon ansambli va Minorai Kalon",
+                "details": "Masjidi Kalon, Mir Arab madrasasi va XII asr minorasi haqida hikoyalar."
+              },
+              {
+                "time": "17:30",
+                "activity": "Ark qal'asi va Bolo Hovuz masjidi",
+                "details": "Buxoro amirlarining qadimiy qarorgohida quyosh botishini kuzatish."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "2-kun: Amirlar saroyi va me'moriy durdonalar",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "Somoniylar maqbarasi va Chashmai Ayub",
+                "details": "IX–X asrlarga oid noyob g'ishtin me'morchilik yodgorligi."
+              },
+              {
+                "time": "11:00",
+                "activity": "Sitorai Mohi Xosa yozgi saroyi",
+                "details": "So'nggi Buxoro amirlarining sharqona va yevropacha uslubdagi yozgi qarorgohi."
+              },
+              {
+                "time": "14:00",
+                "activity": "Chor Minor madrasasi va hunarmandchilik rastalari",
+                "details": "Buxoro zardo'zligi va gilamchilik ustaxonalariga tashrif."
+              },
+              {
+                "time": "16:30",
+                "activity": "Kuzatish va qaytish",
+                "details": "Tezyurar poyezd yoki aviareys orqali qaytish."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Transport va kutib olish/kuzatish xizmatlari",
+          "Tarixiy markazdagi mehmonxonada 1 kecha tunash va nonushta",
+          "Tajribali mahalliy gid hamrohligi",
+          "Ekskursiya dasturidagi muzey va obidalarga kirish chiptalari"
+        ],
+        "excluded": [
+          "Tushlik, kechki ovqat va folklor shou dasturi",
+          "Shaharlararo aviabilet yoki poyezd chiptalari (so'rovga ko'ra qo'shiladi)",
+          "Shaxsiy xarajatlar"
+        ]
+      },
+      "en": {
+        "title": "Bukhara 2-Day Tour",
+        "destinationLabel": "Bukhara",
+        "duration": "2 days / 1 night",
+        "description": "Discover Po-i-Kalyan Ensemble, the Ark Fortress, Lyabi-Hauz, and Sitorai Mokhi-Khosa Summer Palace.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "Day 1: Historic Heart of Noble Bukhara",
+            "schedule": [
+              {
+                "time": "09:30",
+                "activity": "Arrival in Bukhara & Hotel Check-in",
+                "details": "Station or airport pickup and short rest at your Old Town hotel."
+              },
+              {
+                "time": "11:00",
+                "activity": "Lyabi-Hauz Ensemble & Trading Domes",
+                "details": "Visit Nadir Divan-Begi Madrasah and the ancient covered bazaars."
+              },
+              {
+                "time": "13:30",
+                "activity": "Traditional Bukhara Lunch",
+                "details": "Taste authentic Bukharian Oshi Sofi and tandoor delicacies."
+              },
+              {
+                "time": "15:00",
+                "activity": "Po-i-Kalyan Complex & Kalyan Minaret",
+                "details": "Explore Kalyan Mosque, Mir-i-Arab Madrasah, and the iconic 12th-century minaret."
+              },
+              {
+                "time": "17:30",
+                "activity": "Ark Fortress & Bolo-Hauz Mosque",
+                "details": "Watch sunset over the ancient royal citadel of Bukhara Emirs."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "Day 2: Emir's Palace & Architectural Gems",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "Samanids Mausoleum & Chashma-Ayub",
+                "details": "Admire 9th–10th century brickwork masterpieces."
+              },
+              {
+                "time": "11:00",
+                "activity": "Sitorai Mokhi-Khosa Summer Palace",
+                "details": "Tour the elegant summer residence blending Eastern and European styles."
+              },
+              {
+                "time": "14:00",
+                "activity": "Chor Minor & Artisan Workshops",
+                "details": "Visit gold embroidery and traditional silk carpet studios."
+              },
+              {
+                "time": "16:30",
+                "activity": "Transfer & Departure",
+                "details": "Drop-off at railway station or airport for your return journey."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Airport/station transfers and city transport",
+          "1 night in a boutique hotel in the historic center with breakfast",
+          "Experienced local tour guide",
+          "Entrance tickets to all itinerary museums and monuments"
+        ],
+        "excluded": [
+          "Lunches, dinners, and optional folklore show",
+          "Intercity train or flight tickets (arranged on request)",
+          "Personal expenses"
+        ]
+      },
+      "ar": {
+        "title": "جولة بخارى لمدة يومين",
+        "destinationLabel": "بخارى",
+        "duration": "يومان / ليلة واحدة",
+        "description": "استكشف مجمع بوي كاليان وقلعة آرك ومجمع لابي حوض وقصر سيتوراي موخي خوسا الصيفي.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "اليوم الأول: القلب التاريخي لبخارى الشريفة",
+            "schedule": [
+              {
+                "time": "09:30",
+                "activity": "الوصول إلى بخارى وتسجيل الدخول في الفندق",
+                "details": "استقبال من المحطة أو المطار واستراحة قصيرة في البلدة القديمة."
+              },
+              {
+                "time": "11:00",
+                "activity": "مجمع لابي حوض والأسواق المغطاة",
+                "details": "زيارة مدرسة نادر ديوان بيغي والقباب التجارية التاريخية."
+              },
+              {
+                "time": "13:30",
+                "activity": "غداء بخاري تقليدي",
+                "details": "تذوق أطباق بخارى الشهيرة مثل أوشي صوفي وكباب التنور."
+              },
+              {
+                "time": "15:00",
+                "activity": "مجمع بوي كاليان ومئذنة كاليان",
+                "details": "استكشاف المسجد الجامع ومدرسة مير عرب ومئذنة القرن الثاني عشر."
+              },
+              {
+                "time": "17:30",
+                "activity": "قلعة آرك ومسجد بولو حوض",
+                "details": "مشاهدة الغروب عند المقر الملكي القديم لأمراء بخارى."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "اليوم الثاني: قصر الأمير والروائع المعمارية",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "ضريح السامانيين ونبع أيوب",
+                "details": "روائع العمارة الطوبية التي تعود إلى القرنين التاسع والعاشر."
+              },
+              {
+                "time": "11:00",
+                "activity": "قصر سيتوراي موخي خوسا الصيفي",
+                "details": "جولة في القصر الصيفي الذي يجمع بين الطرازين الشرقي والأوروبي."
+              },
+              {
+                "time": "14:00",
+                "activity": "تشور مينور وورش الحرفيين",
+                "details": "زيارة ورش التطريز الذهبي والسجاد الحريري التقليدي."
+              },
+              {
+                "time": "16:30",
+                "activity": "التوصيل والمغادرة",
+                "details": "التوصيل إلى محطة القطار أو المطار لرحلة العودة."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "خدمات الاستقبال والتوصيل والنقل داخل المدينة",
+          "إقامة ليلة واحدة في فندق بالبلدة القديمة مع الإفطار",
+          "مرشد سياحي محلي ذو خبرة",
+          "تذاكر الدخول لجميع المتاحف والمعالم المدرجة"
+        ],
+        "excluded": [
+          "وجبات الغداء والعشاء والعروض الفولكلورية",
+          "تذاكر القطار أو الطيران الداخلي (تُرتب عند الطلب)",
+          "المصاريف الشخصية"
+        ]
+      }
+    }
+  },
+  {
+    "id": "xiva-2-kun",
+    "destination": "Xiva",
+    "rating": 4.8,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalta_Minor_Khiva_2012.jpg?width=1000",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "status": {
+        "uz": "Narxi kiritilmoqda",
+        "en": "Price coming soon",
+        "ar": "السعر قريباً"
+      }
+    },
+    "translations": {
+      "uz": {
+        "title": "Xiva 2 kunlik tur",
+        "destinationLabel": "Xiva",
+        "duration": "2 kun / 1 kecha",
+        "description": "Ichan Qal'a qo'riqxonasi, Kalta Minor, Juma masjidi va Toshhovli saroyining ertaknamo muhiti.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "1-kun: Ochiq osmon ostidagi muzey — Ichan Qal'a",
+            "schedule": [
+              {
+                "time": "10:00",
+                "activity": "Urganchdan Xivaga transfer va mehmonxonaga joylashish",
+                "details": "Ichan Qal'a darvozasi yonidagi milliy mehmonxonaga joylashuv."
+              },
+              {
+                "time": "11:30",
+                "activity": "Kalta Minor va Muhammad Aminxon madrasasi",
+                "details": "Xivaning ramziga aylangan feruza rangli minora bilan tanishuv."
+              },
+              {
+                "time": "13:30",
+                "activity": "Xorazmcha tushlik",
+                "details": "Shivit oshi, tuxum barak va Xorazm palovidan tatib ko'rish."
+              },
+              {
+                "time": "15:00",
+                "activity": "Ko'hna Ark va Oqshayx bobo kuzatuv maydoni",
+                "details": "Xiva xonlarining qadimiy qal'asi va shaharning panoramik manzarasi."
+              },
+              {
+                "time": "18:00",
+                "activity": "Kechki Ichan Qal'a sayri",
+                "details": "Tungi chiroqlar ostida tinch va sehrli qadimiy ko'chalarda sayr."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "2-kun: Xorazm san'ati va hunarmandchiligi",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "Juma masjidi va Pahlavon Mahmud maqbarasi",
+                "details": "213 ta o'ymakor yog'och ustunli masjid va feruza gumbazli majmua."
+              },
+              {
+                "time": "11:30",
+                "activity": "Toshhovli saroyi va Islomxo'ja minorasi",
+                "details": "Allaqulixonning 163 xonali saroyi hamda Xivaning eng baland minorasi."
+              },
+              {
+                "time": "14:00",
+                "activity": "Yog'och o'ymakorligi va ipak gilamchilik ustaxonalari",
+                "details": "Mahalliy ustalar ijodi bilan tanishuv va esdalik xaridlari."
+              },
+              {
+                "time": "16:30",
+                "activity": "Urganch aeroporti yoki vokzaliga kuzatish",
+                "details": "Sayohat yakuni va qulay transfer."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Urganch – Xiva – Urganch komfortabel transfer",
+          "Ichan Qal'a ichidagi mehmonxonada 1 kecha tunash va nonushta",
+          "Barcha Ichan Qal'a obidalariga kirish uchun yagona chipta",
+          "Tajribali Xiva tarixchisi (gid) xizmati"
+        ],
+        "excluded": [
+          "Toshkent – Urganch – Toshkent aviachiptalari",
+          "Tushlik va kechki ovqatlar",
+          "Islomxo'ja minorasiga chiqish qo'shimcha chiptasi"
+        ]
+      },
+      "en": {
+        "title": "Khiva 2-Day Tour",
+        "destinationLabel": "Khiva",
+        "duration": "2 days / 1 night",
+        "description": "Immerse yourself in the fairytale world of Itchan Kala, Kalta Minor, Juma Mosque, and Tosh-Hovli Palace.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "Day 1: Open-Air Museum of Itchan Kala",
+            "schedule": [
+              {
+                "time": "10:00",
+                "activity": "Urgench to Khiva Transfer & Check-in",
+                "details": "Check in to a charming traditional hotel by the gates of Itchan Kala."
+              },
+              {
+                "time": "11:30",
+                "activity": "Kalta Minor & Muhammad Amin Khan Madrasah",
+                "details": "Discover Khiva's iconic turquoise-glazed short minaret."
+              },
+              {
+                "time": "13:30",
+                "activity": "Khorezmian Cuisine Lunch",
+                "details": "Enjoy local specialties including Shivit Oshi and Tukhum Barak."
+              },
+              {
+                "time": "15:00",
+                "activity": "Kunya-Ark Citadel & Watchtower",
+                "details": "Explore the Khiva Khans' fortress and take in panoramic sunset views."
+              },
+              {
+                "time": "18:00",
+                "activity": "Evening Walk in Itchan Kala",
+                "details": "Peaceful stroll along lantern-lit ancient mudbrick alleys."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "Day 2: Khorezmian Art & Craftsmanship",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "Juma Mosque & Pahlavan Mahmud Mausoleum",
+                "details": "See the 213 carved wooden columns and sacred turquoise dome."
+              },
+              {
+                "time": "11:30",
+                "activity": "Tosh-Hovli Palace & Islam Khodja Minaret",
+                "details": "Visit the 163-room royal harem and Khiva's tallest minaret."
+              },
+              {
+                "time": "14:00",
+                "activity": "Woodcarving & Silk Carpet Studios",
+                "details": "Meet local master artisans inside the walled city."
+              },
+              {
+                "time": "16:30",
+                "activity": "Transfer to Urgench Airport / Station",
+                "details": "Comfortable private transfer for departure."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Private Urgench – Khiva – Urgench transfers",
+          "1 night inside Itchan Kala with breakfast",
+          "Unified entrance pass to Itchan Kala monuments",
+          "Expert local Khiva historian guide"
+        ],
+        "excluded": [
+          "Tashkent – Urgench round-trip flight tickets",
+          "Lunches and dinners",
+          "Optional climb ticket for Islam Khodja Minaret"
+        ]
+      },
+      "ar": {
+        "title": "جولة خيوة لمدة يومين",
+        "destinationLabel": "خيوة",
+        "duration": "يومان / ليلة واحدة",
+        "description": "عش الأجواء الأسطورية لقلعة إيجان قلعة ومئذنة كالتا مينور ومسجد الجمعة وقصر توش هوفلي.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "اليوم الأول: المتحف المفتوح — إيجان قلعة",
+            "schedule": [
+              {
+                "time": "10:00",
+                "activity": "الانتقال من أورغنج إلى خيوة وتسجيل الدخول",
+                "details": "الإقامة في فندق تقليدي ساحر بالقرب من بوابات إيجان قلعة."
+              },
+              {
+                "time": "11:30",
+                "activity": "مئذنة كالتا مينور ومدرسة محمد أمين خان",
+                "details": "التعرف على المئذنة الفيروزية الشهيرة التي تُعد رمزاً لخيوة."
+              },
+              {
+                "time": "13:30",
+                "activity": "غداء خوارزمي تقليدي",
+                "details": "تذوق الأطباق المحلية الشهيرة مثل شيفيت أوشي وتوخم باراك."
+              },
+              {
+                "time": "15:00",
+                "activity": "قلعة كونيا آرك وبرج المراقبة",
+                "details": "استكشاف قلعة خانات خيوة ومشاهدة الإطلالة البانورامية للمدينة."
+              },
+              {
+                "time": "18:00",
+                "activity": "جولة مسائية في إيجان قلعة",
+                "details": "نزهة هادئة في الأزقة القديمة المضاءة بالفوانيس."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "اليوم الثاني: الفنون والحرف الخوارزمية",
+            "schedule": [
+              {
+                "time": "09:00",
+                "activity": "مسجد الجمعة وضريح بهلوان محمود",
+                "details": "مشاهدة الـ 213 عموداً خشبياً منحوتاً والقبة الفيروزية المهيبة."
+              },
+              {
+                "time": "11:30",
+                "activity": "قصر توش هوفلي ومئذنة إسلام خوجة",
+                "details": "زيارة القصر الملكي ذي الـ 163 غرفة وأعلى مئذنة في خيوة."
+              },
+              {
+                "time": "14:00",
+                "activity": "ورش نحت الخشب والسجاد الحريري",
+                "details": "لقاء الحرفيين المحليين داخل المدينة المسورة."
+              },
+              {
+                "time": "16:30",
+                "activity": "التوصيل إلى مطار أو محطة أورغنج",
+                "details": "نقل خاص مريح لموعد المغادرة."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "نقل خاص مريح (أورغنج – خيوة – أورغنج)",
+          "إقامة ليلة واحدة داخل إيجان قلعة مع الإفطار",
+          "تذكرة دخول موحدة لمعالم إيجان قلعة",
+          "مرشد سياحي متخصص في تاريخ خيوة"
+        ],
+        "excluded": [
+          "تذاكر الطيران (طشقند – أورغنج – طشقند)",
+          "وجبات الغداء والعشاء",
+          "تذكرة صعود مئذنة إسلام خوجة الاختيارية"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fargona-2-kun",
+    "destination": "Farg'ona vodiysi",
+    "rating": 4.9,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Khud%C3%A1y%C3%A1r_Kh%C3%A1n,_Kokand_(%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%A5%D1%83%D0%B4%D0%BE%D1%8F%D1%80-%D1%85%D0%B0%D0%BD%D0%B0,_Xudoyorxon_o%CA%BBrdasi).jpg?width=1000",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "status": {
+        "uz": "Narxi kiritilmoqda",
+        "en": "Price coming soon",
+        "ar": "السعر قريباً"
+      }
+    },
+    "translations": {
+      "uz": {
+        "title": "Farg'ona vodiysi 2 kunlik tur",
+        "destinationLabel": "Farg'ona vodiysi",
+        "duration": "2 kun / 1 kecha",
+        "description": "Qo'qon Xudoyorxon o'rdasi, Rishton kulolchilik maktabi va Marg'ilon ipak fabrikasi bo'ylab madaniy marshrut.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "1-kun: Qamchiq dovoni, Qo'qon va Rishton kulolchiligi",
+            "schedule": [
+              {
+                "time": "07:30",
+                "activity": "Toshkentdan Qamchiq dovoni orqali yo'lga chiqish",
+                "details": "Go'zal tog' manzaralari bo'ylab qulay avtomobil yoki poyezdda safar."
+              },
+              {
+                "time": "11:00",
+                "activity": "Qo'qon Xudoyorxon o'rdasi va Jome masjidi",
+                "details": "Qo'qon xonligining hashamatli saroyi va qadimiy me'morchiligi."
+              },
+              {
+                "time": "13:30",
+                "activity": "Tushlik va Rishtonga yo'l",
+                "details": "Vodiy milliy taomlaridan tatib ko'rish."
+              },
+              {
+                "time": "15:00",
+                "activity": "Rishton kulolchilik ustaxonalari",
+                "details": "Mashhur ustalar ustaxonasida moviy sopol idishlar yasash jarayoni va master-klass."
+              },
+              {
+                "time": "18:00",
+                "activity": "Farg'ona shahridagi mehmonxonaga joylashish",
+                "details": "Kechki dam olish."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "2-kun: Marg'ilon ipakchiligi va vodiy bozorlari",
+            "schedule": [
+              {
+                "time": "09:30",
+                "activity": "Marg'ilon 'Yodgorlik' ipak fabrikasi",
+                "details": "Atlas va adras matolarini qo'lda to'qish jarayonini jonli kuzatish."
+              },
+              {
+                "time": "12:00",
+                "activity": "Said Ahmad Xo'ja madrasasi va Kumtepa bozori",
+                "details": "Mahalliy hunarmandlar va milliy matolar bilan yaqindan tanishuv."
+              },
+              {
+                "time": "14:00",
+                "activity": "Farg'onacha devzira osh bilan tushlik",
+                "details": "An'anaviy choyxona muhitida tushlik."
+              },
+              {
+                "time": "16:00",
+                "activity": "Toshkentga qaytish",
+                "details": "Qamchiq dovoni orqali poytaxtga qaytish."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Toshkent – Farg'ona vodiysi – Toshkent komfortabel transport",
+          "Farg'onadagi 4 yulduzli mehmonxonada 1 kecha tunash va nonushta",
+          "Rishton kulolchilik va Marg'ilon ipak fabrikasi ekskursiyalari",
+          "Tajribali gid va dasturdagi kirish chiptalari"
+        ],
+        "excluded": [
+          "Tushlik va kechki ovqatlar",
+          "Kulolchilik va ipak mahsulotlari xaridlari",
+          "Shaxsiy xarajatlar"
+        ]
+      },
+      "en": {
+        "title": "Fergana Valley 2-Day Tour",
+        "destinationLabel": "Fergana Valley",
+        "duration": "2 days / 1 night",
+        "description": "Cultural route through Kokand's Khudayar Khan Palace, Rishtan ceramic masters, and Margilan silk weaving factory.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "Day 1: Kamchik Pass, Kokand & Rishtan Ceramics",
+            "schedule": [
+              {
+                "time": "07:30",
+                "activity": "Scenic Drive from Tashkent via Kamchik Pass",
+                "details": "Travel across the Tien Shan mountain pass in a comfortable vehicle."
+              },
+              {
+                "time": "11:00",
+                "activity": "Khudayar Khan Palace & Juma Mosque (Kokand)",
+                "details": "Tour the colorful 19th-century palace of the Kokand Khans."
+              },
+              {
+                "time": "13:30",
+                "activity": "Regional Lunch & Drive to Rishtan",
+                "details": "Enjoy Fergana Valley culinary specialties along the way."
+              },
+              {
+                "time": "15:00",
+                "activity": "Rishtan Ceramic Workshops",
+                "details": "Live pottery demonstration with renowned blue-glaze ceramic masters."
+              },
+              {
+                "time": "18:00",
+                "activity": "Hotel Check-in in Fergana",
+                "details": "Relaxing evening in the garden city of Fergana."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "Day 2: Margilan Silk Heritage & Markets",
+            "schedule": [
+              {
+                "time": "09:30",
+                "activity": "Margilan Yodgorlik Silk Factory",
+                "details": "Witness traditional hand-weaving of vibrant Ikat atlas and adras silk."
+              },
+              {
+                "time": "12:00",
+                "activity": "Said Ahmad Khoja Madrasah & Kumtepa Bazaar",
+                "details": "Explore local artisan stalls and traditional textile markets."
+              },
+              {
+                "time": "14:00",
+                "activity": "Fergana Devzira Plov Lunch",
+                "details": "Authentic teahouse lunch featuring famous red-rice plov."
+              },
+              {
+                "time": "16:00",
+                "activity": "Return to Tashkent",
+                "details": "Evening transfer back over Kamchik Pass to Tashkent."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "Round-trip Tashkent – Fergana Valley comfortable transport",
+          "1 night in a 4-star Fergana hotel with breakfast",
+          "Rishtan pottery & Margilan silk factory tours",
+          "Professional guide & all museum entrance fees"
+        ],
+        "excluded": [
+          "Lunches and dinners",
+          "Ceramics and silk textile purchases",
+          "Personal expenses"
+        ]
+      },
+      "ar": {
+        "title": "جولة وادي فرغانة لمدة يومين",
+        "destinationLabel": "وادي فرغانة",
+        "duration": "يومان / ليلة واحدة",
+        "description": "مسار ثقافي يجمع قصر خودايار خان في قوقند، ومصانع الفخار في ريشتان، ومصنع الحرير في مرغلان.",
+        "itinerary": [
+          {
+            "day": 1,
+            "title": "اليوم الأول: ممر كامتشيك وقوقند وخزف ريشتان",
+            "schedule": [
+              {
+                "time": "07:30",
+                "activity": "الانطلاق من طشقند عبر ممر كامتشيك الجبلي",
+                "details": "رحلة مريحة وسط المناظر الجبلية الخلابة لسلسلة تيان شان."
+              },
+              {
+                "time": "11:00",
+                "activity": "قصر خودايار خان والمسجد الجامع في قوقند",
+                "details": "استكشاف القصر الفخم لخانات قوقند وزخارفه الملونة."
+              },
+              {
+                "time": "13:30",
+                "activity": "الغداء والتوجه إلى ريشتان",
+                "details": "تذوق المأكولات المحلية الأصيلة لوادي فرغانة."
+              },
+              {
+                "time": "15:00",
+                "activity": "ورش الخزف في ريشتان",
+                "details": "عرض حي لصناعة الفخار المزجج باللون الأزرق الفيروزي الشهير."
+              },
+              {
+                "time": "18:00",
+                "activity": "تسجيل الدخول في فندق بمدينة فرغانة",
+                "details": "فترة راحة مسائية في الفندق."
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "اليوم الثاني: حرير مرغلان والأسواق التقليدية",
+            "schedule": [
+              {
+                "time": "09:30",
+                "activity": "مصنع يودغورليك للحرير في مرغلان",
+                "details": "مشاهدة النسيج اليدوي التقليدي لأقمشة الأطلس والأدراس الحريرية."
+              },
+              {
+                "time": "12:00",
+                "activity": "مدرسة سيد أحمد خوجة وسوق كومتبا",
+                "details": "التعرف على الحرفيين المحليين وأسواق المنسوجات التقليدية."
+              },
+              {
+                "time": "14:00",
+                "activity": "غداء بيلاف ديفزيرا الفرغاني",
+                "details": "غداء تقليدي بأرز ديفزيرا الأحمر الشهير."
+              },
+              {
+                "time": "16:00",
+                "activity": "العودة إلى طشقند",
+                "details": "رحلة العودة المريحة عبر ممر كامتشيك إلى العاصمة."
+              }
+            ]
+          }
+        ],
+        "included": [
+          "نقل مريح ذهاباً وإياباً (طشقند – وادي فرغانة)",
+          "إقامة ليلة واحدة في فندق 4 نجوم بفرغانة مع الإفطار",
+          "جولات ورش الفخار في ريشتان ومصنع الحرير في مرغلان",
+          "مرشد سياحي خبير وجميع تذاكر الدخول"
+        ],
+        "excluded": [
+          "وجبات الغداء والعشاء",
+          "مشتريات الفخار والحرير",
+          "المصاريف الشخصية"
+        ]
+      }
+    }
+  }
+]

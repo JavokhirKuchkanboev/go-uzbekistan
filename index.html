@@ -1,0 +1,2392 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Uzbekistan — O'zbekiston Bo'ylab Unutilmas Sayohatlar</title>
+  <meta name="description" content="Ipak yo'lining afsonaviy shaharlariga 2 kunlik eksklyuziv turlar va individual marshrutlar." />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & Cairo (Arab tili uchun) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Maxsus Ranglar va Shriftlar Sozlamasi -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            silk: {
+              teal: '#0F766E',
+              tealDark: '#0A4F4A',
+              sapphire: '#0F52BA',
+              sapphireDark: '#0A367A',
+              gold: '#D4AF37',
+              goldLight: '#F3E3AD',
+              goldDark: '#B59024',
+              bg: '#F8FAFC',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Cairo"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', '"Cairo"', 'Georgia', 'serif'],
+            arabic: ['"Cairo"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'card-elevated': '0 20px 50px -12px rgba(10, 54, 122, 0.25)',
+            'gold-glow': '0 10px 25px -5px rgba(212, 175, 55, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Arab tili (RTL) rejimi uchun Cairo shrifti */
+    html[dir="rtl"] body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    html[dir="rtl"] .font-serif {
+      font-family: 'Cairo', Georgia, serif;
+    }
+
+    /* Ipak yo'li nafis geometrik naqsh (SVG pattern overlay) */
+    .silk-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23D4AF37' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M30 0l8.78 21.22L60 30l-21.22 8.78L30 60l-8.78-21.22L0 30l21.22-8.78z'/%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Select dropdown uchun toza stil */
+    select.custom-select {
+      padding-inline-end: 1rem;
+    }
+
+    /* Header scroll holati */
+    .header-scrolled {
+      background-color: rgba(248, 250, 252, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 4px 24px -4px rgba(15, 82, 186, 0.08);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+    }
+
+    /* Yumshoq kirish animatsiyasi */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .animate-delay-1 { animation-delay: 0.12s; opacity: 0; }
+    .animate-delay-2 { animation-delay: 0.24s; opacity: 0; }
+    .animate-delay-3 { animation-delay: 0.36s; opacity: 0; }
+  </style>
+</head>
+
+<body class="bg-silk-bg text-slate-800 font-sans antialiased selection:bg-silk-gold/30 selection:text-silk-tealDark">
+
+  <!-- ===================== HEADER (YUQORI MENYU) ===================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-gradient-to-b from-slate-950/60 to-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-3">
+
+        <!-- Chap tomon: Brend Logotipi -->
+        <a href="#bosh-sahifa" class="flex items-center gap-3 group focus:outline-none shrink-0">
+          <div class="relative w-11 h-11 rounded-xl bg-gradient-to-br from-silk-teal to-silk-sapphire flex items-center justify-center shadow-md ring-1 ring-silk-gold/40 group-hover:scale-105 transition-transform duration-300">
+            <svg class="w-6 h-6 text-silk-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2.5C9.2 5.2 6 8.3 6 12.2V19h12v-6.8C18 8.3 14.8 5.2 12 2.5z" />
+              <path d="M9.5 19v-3.5a2.5 2.5 0 0 1 5 0V19" />
+              <path d="M4 19h16" />
+              <circle cx="12" cy="9" r="1.2" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+          <div class="flex flex-col leading-tight">
+            <span id="brand-title" class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-white transition-colors duration-300">
+              Go <span class="text-silk-gold">Uzbekistan</span>
+            </span>
+            <span id="brand-subtitle" data-i18n="brandSubtitle" class="text-[10px] uppercase tracking-[0.22em] text-white/75 font-medium transition-colors duration-300">
+              Silk Road Travel
+            </span>
+          </div>
+        </a>
+
+        <!-- O'rta qism: Desktop Menyu Linklari -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Asosiy navigatsiya">
+          <a href="#bosh-sahifa" data-i18n="navHome" class="nav-link relative py-1 text-sm font-medium text-white/95 hover:text-silk-gold transition-colors after:content-[''] after:absolute after:start-0 after:bottom-0 after:w-full after:h-0.5 after:bg-silk-gold after:scale-x-100 after:transition-transform">
+            Bosh sahifa
+          </a>
+          <a href="#turlar" data-i18n="navTours" class="nav-link relative py-1 text-sm font-medium text-white/90 hover:text-silk-gold transition-colors after:content-[''] after:absolute after:start-0 after:bottom-0 after:w-full after:h-0.5 after:bg-silk-gold after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left">
+            Turlar
+          </a>
+          <a href="#kafolatlar" data-i18n="navGuarantees" class="nav-link relative py-1 text-sm font-medium text-white/90 hover:text-silk-gold transition-colors after:content-[''] after:absolute after:start-0 after:bottom-0 after:w-full after:h-0.5 after:bg-silk-gold after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left">
+            Kafolatlar
+          </a>
+          <a href="#biz-haqimizda" data-i18n="navAbout" class="nav-link relative py-1 text-sm font-medium text-white/90 hover:text-silk-gold transition-colors after:content-[''] after:absolute after:start-0 after:bottom-0 after:w-full after:h-0.5 after:bg-silk-gold after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left">
+            Biz haqimizda
+          </a>
+        </nav>
+
+        <!-- O'ng tomon: Til tanlagich (UZ | EN | AR), Bog'lanish CTA va Mobil Hamburger -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Til almashtirgich (Desktop & Tablet) -->
+          <div
+            id="lang-switcher-desktop"
+            class="hidden sm:inline-flex items-center p-1 rounded-full bg-white/15 backdrop-blur-md border border-white/25 transition-colors duration-300"
+            role="group"
+            aria-label="Tilni tanlang"
+          >
+            <button type="button" data-lang="uz" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold transition-all">UZ</button>
+            <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold transition-all">EN</button>
+            <button type="button" data-lang="ar" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold transition-all">AR</button>
+          </div>
+
+          <button
+            type="button"
+            id="contact-btn-desktop"
+            class="hidden lg:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-silk-gold hover:bg-silk-goldDark text-slate-950 font-semibold text-sm shadow-gold-glow transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0"
+          >
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+            </svg>
+            <span data-i18n="navContactBtn">Bog'lanish</span>
+          </button>
+
+          <!-- Mobil Hamburger Tugmasi -->
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-white hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-silk-gold transition-colors"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Menyuni ochish"
+          >
+            <svg id="icon-hamburger" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg id="icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobil Menyu (Hamburger bosilganda ochiladi) -->
+    <div
+      id="mobile-menu"
+      class="lg:hidden hidden bg-white/95 backdrop-blur-xl border-b border-silk-gold/25 shadow-xl"
+    >
+      <div class="px-4 pt-3 pb-6 space-y-1">
+        <!-- Mobil til almashtirgich -->
+        <div class="flex items-center justify-between px-3 py-2.5 mb-2 rounded-xl bg-slate-100/90">
+          <span data-i18n="langLabel" class="text-xs font-semibold uppercase tracking-wider text-slate-500">Til</span>
+          <div class="inline-flex items-center gap-1" role="group" aria-label="Tilni tanlang">
+            <button type="button" data-lang="uz" class="lang-btn-mobile px-3 py-1 rounded-lg text-xs font-bold transition-all">UZ</button>
+            <button type="button" data-lang="en" class="lang-btn-mobile px-3 py-1 rounded-lg text-xs font-bold transition-all">EN</button>
+            <button type="button" data-lang="ar" class="lang-btn-mobile px-3 py-1 rounded-lg text-xs font-bold transition-all">AR</button>
+          </div>
+        </div>
+
+        <a href="#bosh-sahifa" data-i18n="navHome" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-silk-teal bg-silk-teal/10">
+          Bosh sahifa
+        </a>
+        <a href="#turlar" data-i18n="navTours" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-silk-teal transition-colors">
+          Turlar
+        </a>
+        <a href="#kafolatlar" data-i18n="navGuarantees" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-silk-teal transition-colors">
+          Kafolatlar
+        </a>
+        <a href="#biz-haqimizda" data-i18n="navAbout" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-silk-teal transition-colors">
+          Biz haqimizda
+        </a>
+        <div class="pt-3 px-2">
+          <button
+            type="button"
+            id="contact-btn-mobile"
+            class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-silk-teal to-silk-sapphire text-white font-semibold text-base shadow-md hover:opacity-95 transition-opacity"
+          >
+            <svg class="w-5 h-5 text-silk-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+            </svg>
+            <span data-i18n="navContactBtn">Bog'lanish</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO SECTION (ASOSIY BANNER) ===================== -->
+  <main>
+    <section
+      id="bosh-sahifa"
+      class="relative min-h-screen flex items-center justify-center pt-28 pb-20 sm:pt-32 sm:pb-24 overflow-hidden bg-gradient-to-br from-silk-sapphireDark via-silk-tealDark to-slate-900"
+    >
+      <!-- Orqa fon rasmi (Samarqand Registon maydoni) -->
+      <div
+        class="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105"
+        style="background-image: url('https://commons.wikimedia.org/wiki/Special:FilePath/Registan_square_Samarkand.jpg?width=1600');"
+        aria-hidden="true"
+      ></div>
+
+      <!-- To'q ko'k / firuza gradient overlay -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-silk-tealDark/70 to-silk-sapphireDark/85"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Nafis Ipak yo'li geometrik naqsh qatlami -->
+      <div class="absolute inset-0 silk-pattern opacity-80 pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Dekorativ oltin nur effekti -->
+      <div
+        class="absolute -top-24 left-1/2 -translate-x-1/2 w-[680px] h-[340px] rounded-full bg-silk-gold/15 blur-3xl pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Hero Kontent -->
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="text-center max-w-4xl mx-auto">
+
+          <!-- Yuqori brend nishoni -->
+          <div class="animate-fade-up inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-silk-gold/40 text-silk-goldLight text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-silk-gold animate-pulse"></span>
+            <span data-i18n="heroBadge">Buyuk Ipak Yo'li Merosi • Eksklyuziv Sayohatlar</span>
+          </div>
+
+          <!-- Asosiy Sarlavha -->
+          <h1 class="animate-fade-up animate-delay-1 font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-bold text-white leading-[1.12] tracking-tight">
+            <span data-i18n="heroTitle1">O'zbekiston Bo'ylab</span>
+            <span data-i18n="heroTitle2" class="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-silk-goldLight via-silk-gold to-amber-300">
+              Unutilmas Sayohatlar
+            </span>
+          </h1>
+
+          <!-- Ostki Sarlavha -->
+          <p data-i18n="heroSubtitle" class="animate-fade-up animate-delay-2 mt-6 text-base sm:text-lg md:text-xl text-slate-200/95 max-w-2xl mx-auto leading-relaxed font-normal">
+            Ipak yo'lining afsonaviy shaharlariga 2 kunlik eksklyuziv turlar va individual marshrutlar
+          </p>
+        </div>
+
+        <!-- Interaktiv Qidiruv / Filtr Bloki (Card) -->
+        <div class="animate-fade-up animate-delay-3 mt-10 sm:mt-12 max-w-4xl mx-auto">
+          <form
+            id="tour-search-form"
+            class="bg-white/95 backdrop-blur-xl rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-7 shadow-card-elevated border border-white/60 ring-1 ring-silk-gold/30"
+          >
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-5 items-end">
+
+              <!-- 1. Yo'nalishni tanlang -->
+              <div class="md:col-span-5 text-start">
+                <label for="destination-select" class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+                  <svg class="w-4 h-4 text-silk-teal shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                  </svg>
+                  <span data-i18n="searchDestLabel">Yo'nalishni tanlang</span>
+                </label>
+                <select
+                  id="destination-select"
+                  name="destination"
+                  class="custom-select w-full h-13 py-3.5 px-4 rounded-xl bg-silk-bg border border-slate-200 text-slate-800 font-medium text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-silk-teal/30 focus:border-silk-teal transition-all cursor-pointer"
+                >
+                  <option value="Barcha yo'nalishlar" data-i18n="optAll">Barcha yo'nalishlar</option>
+                  <option value="Samarqand" data-i18n="citySamarkand">Samarqand</option>
+                  <option value="Buxoro" data-i18n="cityBukhara">Buxoro</option>
+                  <option value="Xiva" data-i18n="cityKhiva">Xiva</option>
+                  <option value="Farg'ona vodiysi" data-i18n="cityFergana">Farg'ona vodiysi</option>
+                </select>
+              </div>
+
+              <!-- 2. Davomiyligi -->
+              <div class="md:col-span-4 text-start">
+                <label for="duration-select" class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+                  <svg class="w-4 h-4 text-silk-teal shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                  </svg>
+                  <span data-i18n="searchDurLabel">Davomiyligi</span>
+                </label>
+                <select
+                  id="duration-select"
+                  name="duration"
+                  class="custom-select w-full h-13 py-3.5 px-4 rounded-xl bg-silk-bg border border-slate-200 text-slate-800 font-medium text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-silk-teal/30 focus:border-silk-teal transition-all cursor-pointer"
+                >
+                  <option value="2 kunlik turlar" data-i18n="opt2Days" selected>2 kunlik turlar</option>
+                </select>
+              </div>
+
+              <!-- 3. Turlarni qidirish tugmasi -->
+              <div class="md:col-span-3">
+                <button
+                  type="submit"
+                  class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-silk-teal to-silk-sapphire hover:from-silk-tealDark hover:to-silk-sapphireDark text-white font-semibold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 hover:-translate-y-0.5 active:translate-y-0"
+                >
+                  <svg class="w-5 h-5 text-silk-gold shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                  </svg>
+                  <span data-i18n="searchBtn">Turlarni qidirish</span>
+                </button>
+              </div>
+
+            </div>
+
+            <!-- Tezkor shahar tanlov chiplari -->
+            <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+              <span data-i18n="popularLabel" class="font-medium text-slate-400">Ommabop:</span>
+              <button type="button" data-city="Samarqand" data-i18n="citySamarkand" class="quick-city-btn px-3 py-1 rounded-full bg-slate-100 hover:bg-silk-teal/10 hover:text-silk-teal font-medium transition-colors">
+                Samarqand
+              </button>
+              <button type="button" data-city="Buxoro" data-i18n="cityBukhara" class="quick-city-btn px-3 py-1 rounded-full bg-slate-100 hover:bg-silk-teal/10 hover:text-silk-teal font-medium transition-colors">
+                Buxoro
+              </button>
+              <button type="button" data-city="Xiva" data-i18n="cityKhiva" class="quick-city-btn px-3 py-1 rounded-full bg-slate-100 hover:bg-silk-teal/10 hover:text-silk-teal font-medium transition-colors">
+                Xiva
+              </button>
+              <button type="button" data-city="Farg'ona vodiysi" data-i18n="cityFergana" class="quick-city-btn px-3 py-1 rounded-full bg-slate-100 hover:bg-silk-teal/10 hover:text-silk-teal font-medium transition-colors">
+                Farg'ona vodiysi
+              </button>
+            </div>
+          </form>
+
+          <!-- Qidiruv natijasi uchun interaktiv xabar qutisi -->
+          <div
+            id="search-result-box"
+            class="hidden mt-4 p-4 sm:p-5 rounded-2xl bg-white/95 backdrop-blur-md border border-silk-gold/40 shadow-lg text-start transition-all duration-300"
+            role="status"
+            aria-live="polite"
+          >
+            <div class="flex items-start justify-between gap-4">
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-silk-teal/10 text-silk-teal flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 id="result-title" class="font-semibold text-slate-900 text-sm sm:text-base"></h2>
+                  <p id="result-description" class="text-xs sm:text-sm text-slate-600 mt-1"></p>
+                </div>
+              </div>
+              <button
+                type="button"
+                id="close-result-btn"
+                class="text-slate-400 hover:text-slate-700 p-1 rounded-lg transition-colors"
+                aria-label="Natijani yopish"
+              >
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Ishonch ko'rsatkichlari -->
+          <div class="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs sm:text-sm text-white/85">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-silk-gold shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <span data-i18n="trustRating">4.9/5 Sayohatchilar bahosi</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-silk-gold shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+              <span data-i18n="trustPrepay">0% Oldindan to'lovsiz bron</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-silk-gold shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span data-i18n="trustSupport">24/7 Qo'llab-quvvatlash</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastki to'lqinli o'tish -->
+      <div class="absolute bottom-0 left-0 right-0 leading-none pointer-events-none" aria-hidden="true">
+        <svg class="w-full h-10 sm:h-16 text-silk-bg" viewBox="0 0 1440 80" preserveAspectRatio="none" fill="currentColor">
+          <path d="M0,48 C360,96 1080,0 1440,48 L1440,80 L0,80 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===================== 1. KAFOLATLAR VA AFZALLIKLAR BO'LIMI ===================== -->
+    <section id="kafolatlar" class="relative py-16 sm:py-20 bg-silk-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Bo'lim sarlavhasi -->
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+          <span data-i18n="guaranteesBadge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-silk-teal/10 text-silk-teal text-xs font-semibold uppercase tracking-wider border border-silk-teal/20">
+            Ishonch va Qulaylik
+          </span>
+          <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+            <span data-i18n="guaranteesHeadingPrefix">Nega Aynan</span> <span class="text-silk-teal">Go Uzbekistan</span>?
+          </h2>
+          <p data-i18n="guaranteesSubtitle" class="mt-3 text-sm sm:text-base text-slate-600">
+            Har bir sayohatingiz xavfsiz, qulay va unutilmas o'tishi uchun biz eng yuqori xizmat kafolatlarini taqdim etamiz.
+          </p>
+        </div>
+
+        <!-- 4 ta kafolat kartochkalari -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- 1. Bepul bekor qilish -->
+          <article class="group relative bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-silk-teal/15 to-silk-sapphire/10 text-silk-teal flex items-center justify-center mb-5 ring-1 ring-silk-teal/20 group-hover:scale-110 group-hover:bg-silk-teal group-hover:text-white transition-all duration-300">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <h3 data-i18n="g1Title" class="font-serif text-lg font-bold text-slate-900 group-hover:text-silk-teal transition-colors">
+              Bepul bekor qilish
+            </h3>
+            <p data-i18n="g1Desc" class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Rejalar o'zgarsa, sayohatni jarimasiz bekor qilish imkoniyati.
+            </p>
+            <div class="mt-5 h-0.5 w-10 bg-silk-gold/60 rounded-full group-hover:w-16 transition-all duration-300"></div>
+          </article>
+
+          <!-- 2. Hozir bron qilib, keyin to'lash -->
+          <article class="group relative bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-silk-sapphire/15 to-silk-teal/10 text-silk-sapphire flex items-center justify-center mb-5 ring-1 ring-silk-sapphire/20 group-hover:scale-110 group-hover:bg-silk-sapphire group-hover:text-white transition-all duration-300">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z" />
+              </svg>
+            </div>
+            <h3 data-i18n="g2Title" class="font-serif text-lg font-bold text-slate-900 group-hover:text-silk-sapphire transition-colors">
+              Hozir bron qilib, keyin to'lash
+            </h3>
+            <p data-i18n="g2Desc" class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Joyni oldindan band qiling, to'lovni keyinroq amalga oshiring.
+            </p>
+            <div class="mt-5 h-0.5 w-10 bg-silk-gold/60 rounded-full group-hover:w-16 transition-all duration-300"></div>
+          </article>
+
+          <!-- 3. 24/7 Qo'llab-quvvatlash -->
+          <article class="group relative bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-silk-gold/20 to-amber-500/10 text-silk-goldDark flex items-center justify-center mb-5 ring-1 ring-silk-gold/30 group-hover:scale-110 group-hover:bg-silk-gold group-hover:text-slate-950 transition-all duration-300">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 data-i18n="g3Title" class="font-serif text-lg font-bold text-slate-900 group-hover:text-silk-teal transition-colors">
+              24/7 Qo'llab-quvvatlash
+            </h3>
+            <p data-i18n="g3Desc" class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Sayohat davomida kechayu kunduz doimiy aloqa va yordam.
+            </p>
+            <div class="mt-5 h-0.5 w-10 bg-silk-gold/60 rounded-full group-hover:w-16 transition-all duration-300"></div>
+          </article>
+
+          <!-- 4. Individual marshrutlar -->
+          <article class="group relative bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-silk-teal/15 to-silk-gold/15 text-silk-teal flex items-center justify-center mb-5 ring-1 ring-silk-teal/20 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-silk-teal group-hover:to-silk-sapphire group-hover:text-white transition-all duration-300">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" />
+              </svg>
+            </div>
+            <h3 data-i18n="g4Title" class="font-serif text-lg font-bold text-slate-900 group-hover:text-silk-teal transition-colors">
+              Individual marshrutlar
+            </h3>
+            <p data-i18n="g4Desc" class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Sizning xohish va sur'atingizga moslashtirilgan maxsus dasturlar.
+            </p>
+            <div class="mt-5 h-0.5 w-10 bg-silk-gold/60 rounded-full group-hover:w-16 transition-all duration-300"></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. TURLAR KATALOGI BO'LIMI ===================== -->
+    <section id="turlar" class="relative py-16 sm:py-24 bg-gradient-to-b from-white via-silk-bg to-white border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Bo'lim sarlavhasi -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div class="max-w-2xl">
+            <span data-i18n="toursBadge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-silk-gold/15 text-silk-goldDark text-xs font-semibold uppercase tracking-wider border border-silk-gold/30">
+              Eksklyuziv Yo'nalishlar
+            </span>
+            <h2 data-i18n="toursHeading" class="mt-3 font-serif text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+              Eng Mashhur 2 Kunlik Turlar
+            </h2>
+            <p data-i18n="toursSubtitle" class="mt-2.5 text-sm sm:text-base text-slate-600">
+              O'zbekistonning yuragi bo'lgan qadimiy shaharlarga qulay transport, tajribali gidlar va eng sara marshrutlar bilan sayohat qiling.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5 self-start md:self-auto">
+            <button
+              type="button"
+              id="reset-filter-btn"
+              class="hidden items-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-medium transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+              <span data-i18n="resetFilter">Barchasini ko'rsatish</span>
+            </button>
+            <div
+              id="tours-count-badge"
+              class="flex items-center gap-2 text-xs sm:text-sm font-medium text-silk-teal bg-silk-teal/10 px-4 py-2 rounded-full border border-silk-teal/20"
+            >
+              <span class="w-2 h-2 rounded-full bg-silk-gold"></span>
+              <span id="tours-count-text">Turlar yuklanmoqda...</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dinamik tur kartochkalari konteyneri (tours.json orqali to'ldiriladi) -->
+        <div id="tours-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. TRANSPORT VA QULAYLIKLAR BO'LIMI ===================== -->
+    <section id="biz-haqimizda" class="relative py-16 sm:py-20 bg-silk-bg border-t border-slate-200/70">
+      <div id="transport" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Bo'lim sarlavhasi -->
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+          <span data-i18n="transportBadge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-silk-sapphire/10 text-silk-sapphire text-xs font-semibold uppercase tracking-wider border border-silk-sapphire/20">
+            Transport va Qulayliklar
+          </span>
+          <h2 data-i18n="transportHeading" class="mt-3 font-serif text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+            Manzilga Qulay va Tezkor Yetib Boring
+          </h2>
+          <p data-i18n="transportSubtitle" class="mt-3 text-sm sm:text-base text-slate-600">
+            Toshkentdan Samarqand, Buxoro, Xiva va Farg'ona vodiysigacha bo'lgan barcha yo'l va transfer masalalarini biz hal qilamiz.
+          </p>
+        </div>
+
+        <!-- 3 ta transport va qulaylik kartochkasi -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+
+          <!-- 1. Tezyurar poyezdlar -->
+          <article class="group bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/85 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-silk-teal/15 to-silk-sapphire/15 text-silk-teal flex items-center justify-center ring-1 ring-silk-teal/20 group-hover:bg-silk-teal group-hover:text-white transition-all duration-300">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+                </svg>
+              </div>
+              <span data-i18n="t1Badge" class="px-3 py-1 rounded-full bg-silk-teal/10 text-silk-teal text-xs font-semibold">
+                Afrosiyob &amp; Sharq
+              </span>
+            </div>
+            <h3 data-i18n="t1Title" class="font-serif text-xl font-bold text-slate-900 group-hover:text-silk-teal transition-colors">
+              Tezyurar Poyezd Qatnovlari
+            </h3>
+            <p data-i18n="t1Desc" class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Toshkentdan Samarqand (2 soat) va Buxoroga (3.5 soat) zamonaviy tezyurar poyezdlar hamda Xivaga qulay tungi vagonlar uchun chiptalar oldindan band qilinadi.
+            </p>
+            <ul class="mt-4 pt-4 border-t border-slate-100 space-y-1.5 text-xs text-slate-500">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-silk-gold shrink-0"></span><span data-i18n="t1Bullet1">Ekonom, Biznes va VIP klass tanlovlari</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-silk-gold shrink-0"></span><span data-i18n="t1Bullet2">Elektron chiptalar kafolati</span></li>
+            </ul>
+          </article>
+
+          <!-- 2. Ichki aviaqatnovlar -->
+          <article class="group bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/85 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-silk-sapphire/15 to-silk-teal/10 text-silk-sapphire flex items-center justify-center ring-1 ring-silk-sapphire/20 group-hover:bg-silk-sapphire group-hover:text-white transition-all duration-300">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                </svg>
+              </div>
+              <span data-i18n="t2Badge" class="px-3 py-1 rounded-full bg-silk-sapphire/10 text-silk-sapphire text-xs font-semibold">
+                1.5 soatda Xivada
+              </span>
+            </div>
+            <h3 data-i18n="t2Title" class="font-serif text-xl font-bold text-slate-900 group-hover:text-silk-sapphire transition-colors">
+              Ichki Aviaqatnovlar
+            </h3>
+            <p data-i18n="t2Desc" class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Uzoq masofalarda vaqtingizni tejash uchun Toshkent – Urganch (Xiva), Buxoro va Farg'ona yo'nalishlarida to'g'ridan-to'g'ri ichki aviareyslarni tashkil qilamiz.
+            </p>
+            <ul class="mt-4 pt-4 border-t border-slate-100 space-y-1.5 text-xs text-slate-500">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-silk-gold shrink-0"></span><span data-i18n="t2Bullet1">Qulay uchish vaqtlari bilan moslashuv</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-silk-gold shrink-0"></span><span data-i18n="t2Bullet2">Aeroportda VIP kutib olish imkoniyati</span></li>
+            </ul>
+          </article>
+
+          <!-- 3. Shaxsiy transferlar -->
+          <article class="group bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/85 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-silk-gold/20 to-amber-500/10 text-silk-goldDark flex items-center justify-center ring-1 ring-silk-gold/30 group-hover:bg-silk-gold group-hover:text-slate-950 transition-all duration-300">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+              </div>
+              <span data-i18n="t3Badge" class="px-3 py-1 rounded-full bg-silk-gold/15 text-silk-goldDark text-xs font-semibold">
+                Eshikdan eshikkacha
+              </span>
+            </div>
+            <h3 data-i18n="t3Title" class="font-serif text-xl font-bold text-slate-900 group-hover:text-silk-teal transition-colors">
+              Shaxsiy Transfer Xizmatlari
+            </h3>
+            <p data-i18n="t3Desc" class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Vokzal va aeroportdan kutib olish, shaharlararo (jumladan Qamchiq dovoni orqali) zamonaviy konditsionerli sedan va minivenlarda xavfsiz harakatlanish.
+            </p>
+            <ul class="mt-4 pt-4 border-t border-slate-100 space-y-1.5 text-xs text-slate-500">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-silk-gold shrink-0"></span><span data-i18n="t3Bullet1">O'zbek, rus va ingliz tilida haydovchilar</span></li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-silk-gold shrink-0"></span><span data-i18n="t3Bullet2">Kichik va oilaviy guruhlar uchun maxsus avtomobillar</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. BRON QILISH VA BOG'LANISH FORMASI ===================== -->
+    <section id="boglanish" class="relative py-16 sm:py-24 bg-white border-t border-slate-200/70 overflow-hidden">
+      <!-- Dekorativ fon urg'usi -->
+      <div class="absolute top-0 right-0 w-96 h-96 bg-silk-teal/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute bottom-0 left-0 w-80 h-80 bg-silk-gold/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Chap tomon: Ma'lumot, Kafolat va Tezkor Aloqa tugmalari -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <span data-i18n="bookingBadge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-silk-gold/15 text-silk-goldDark text-xs font-semibold uppercase tracking-wider border border-silk-gold/30">
+                Tezkor Bron Qilish
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                <span data-i18n="noPrepayBadge">Oldindan to'lovsiz (0% Prepayment)</span>
+              </span>
+            </div>
+
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight leading-tight">
+              <span data-i18n="bookingHeading1">Sayohatingizni Hozir</span> <span data-i18n="bookingHeading2" class="text-silk-teal">Rejalashtiring</span>
+            </h2>
+            <p data-i18n="bookingSubtitle" class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              O'zingizga ma'qul turni tanlang va so'rov qoldiring. Tur-menejerlarimiz 15 daqiqa ichida siz bilan bog'lanib, barcha tafsilotlar va aniq narxni taqdim etishadi.
+            </p>
+
+            <div class="space-y-4 pt-1">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0 ring-1 ring-emerald-200">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 data-i18n="bookingGuarantee1Title" class="font-semibold text-slate-900 text-sm">Oldindan to'lovsiz bron (0% Prepayment)</h3>
+                  <p data-i18n="bookingGuarantee1Desc" class="text-xs sm:text-sm text-slate-500 mt-0.5">Joyingizni hozir band qiling, to'lovni sayohat vaqtida yoki keyinroq amalga oshirasiz.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-silk-sapphire/10 text-silk-sapphire flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 data-i18n="bookingGuarantee2Title" class="font-semibold text-slate-900 text-sm">15 daqiqada javob</h3>
+                  <p data-i18n="bookingGuarantee2Desc" class="text-xs sm:text-sm text-slate-500 mt-0.5">WhatsApp, Telegram, telefon yoki Email orqali tezkor aloqa.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- To'g'ridan-to'g'ri WhatsApp va Email tugmalari -->
+            <div class="pt-3 border-t border-slate-100">
+              <p data-i18n="directContactPrompt" class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
+                Yoki to'g'ridan-to'g'ri yozing:
+              </p>
+              <div class="flex flex-wrap gap-3">
+                <a
+                  id="booking-whatsapp-btn"
+                  href="https://wa.me/998901234567"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white text-sm font-semibold shadow-sm hover:shadow-md transition-all"
+                >
+                  <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375a9.928 9.928 0 004.75 1.219c5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.328-5.109-4.438-5.266-4.641-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391h.594c.188 0 .453-.078.703.531.266.641.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.141.688-.078.188-.219.797-.938 1.016-1.266.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+                  </svg>
+                  <span data-i18n="whatsappWriteBtn">WhatsApp orqali yozish</span>
+                </a>
+                <a
+                  id="booking-email-btn"
+                  href="mailto:info@gouzbekistan.uz"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-silk-bg hover:bg-slate-100 text-slate-800 border border-slate-200 hover:border-silk-teal text-sm font-semibold transition-all"
+                >
+                  <svg class="w-4 h-4 text-silk-teal shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                  </svg>
+                  <span data-i18n="emailBtn">Email orqali murojaat</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- O'ng tomon: Bron qilish formasi (karta/to'lov maydoni YO'Q) -->
+          <div class="lg:col-span-7">
+            <div class="bg-silk-bg rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-9 border border-slate-200/90 shadow-card-elevated">
+              <!-- Forma tepasidagi 0% Prepayment kafolat paneli -->
+              <div class="mb-6 flex flex-wrap items-center justify-between gap-3 p-3.5 rounded-xl bg-emerald-50/90 border border-emerald-200/90">
+                <div class="flex items-center gap-2.5">
+                  <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                    </svg>
+                  </span>
+                  <span data-i18n="noPrepayBadge" class="text-xs sm:text-sm font-bold text-emerald-900">
+                    Oldindan to'lovsiz (0% Prepayment)
+                  </span>
+                </div>
+                <span data-i18n="noCardRequired" class="text-xs font-medium text-emerald-700">
+                  Bank kartasi talab qilinmaydi
+                </span>
+              </div>
+
+              <form id="booking-form" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="booking-name" data-i18n="formNameLabel" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+                      Ism-familiya
+                    </label>
+                    <input
+                      id="booking-name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Masalan: Azizbek Karimov"
+                      class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-silk-teal/30 focus:border-silk-teal transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label for="booking-contact" data-i18n="formContactLabel" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+                      Telefon raqam yoki Telegram username
+                    </label>
+                    <input
+                      id="booking-contact"
+                      name="contact"
+                      type="text"
+                      required
+                      placeholder="+998 90 123 45 67 yoki @username"
+                      class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-silk-teal/30 focus:border-silk-teal transition-all"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="booking-tour" data-i18n="formTourLabel" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+                    Qaysi tur qiziqtiryapti?
+                  </label>
+                  <select
+                    id="booking-tour"
+                    name="tour"
+                    required
+                    class="custom-select w-full py-3 px-4 rounded-xl bg-white border border-slate-200 text-slate-800 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-silk-teal/30 focus:border-silk-teal transition-all cursor-pointer"
+                  >
+                    <option value="Samarqand" data-i18n="tourOptSamarkand">Samarqand 2 kunlik tur</option>
+                    <option value="Buxoro" data-i18n="tourOptBukhara">Buxoro 2 kunlik tur</option>
+                    <option value="Xiva" data-i18n="tourOptKhiva">Xiva 2 kunlik tur</option>
+                    <option value="Farg'ona vodiysi" data-i18n="tourOptFergana">Farg'ona vodiysi 2 kunlik tur</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="booking-note" data-i18n="formNoteLabel" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+                    Qo'shimcha izoh (sana yoki yo'lovchilar soni)
+                  </label>
+                  <textarea
+                    id="booking-note"
+                    name="note"
+                    rows="3"
+                    placeholder="Masalan: 15-may kuni 2 kishi uchun oilaviy tur rejalashtiryapmiz..."
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-silk-teal/30 focus:border-silk-teal transition-all resize-none"
+                  ></textarea>
+                </div>
+
+                <div class="space-y-3">
+                  <button
+                    type="submit"
+                    class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-silk-teal to-silk-sapphire hover:from-silk-tealDark hover:to-silk-sapphireDark text-white font-semibold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 hover:-translate-y-0.5 active:translate-y-0"
+                  >
+                    <svg class="w-5 h-5 text-silk-gold shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                    </svg>
+                    <span data-i18n="formSubmitBtn">So'rov yuborish</span>
+                  </button>
+                  <p data-i18n="formPrepayNote" class="text-xs text-center text-slate-600 leading-relaxed">
+                    Oldindan to'lov talab qilinmaydi — joyingizni hozir band qiling, to'lovni sayohat vaqtida yoki keyinroq amalga oshirasiz.
+                  </p>
+                </div>
+              </form>
+
+              <!-- Tasdiqlash xabari -->
+              <div
+                id="booking-success"
+                class="hidden text-center py-8 px-4 space-y-4"
+                role="status"
+                aria-live="polite"
+              >
+                <div class="w-16 h-16 rounded-2xl bg-silk-teal/15 text-silk-teal flex items-center justify-center mx-auto ring-1 ring-silk-teal/25">
+                  <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 data-i18n="bookingSuccessTitle" class="font-serif text-2xl font-bold text-slate-900">
+                    So'rovingiz qabul qilindi, tez orada bog'lanamiz!
+                  </h3>
+                  <p id="booking-success-meta" class="mt-2 text-sm text-slate-600"></p>
+                </div>
+                <button
+                  type="button"
+                  id="new-booking-btn"
+                  data-i18n="bookingNewBtn"
+                  class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-silk-teal text-slate-700 hover:text-silk-teal text-sm font-semibold transition-colors"
+                >
+                  Yana so'rov yuborish
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 5. FOOTER (PASTKI QISM) ===================== -->
+  <footer class="relative bg-gradient-to-br from-slate-950 via-silk-sapphireDark to-silk-tealDark text-slate-200 overflow-hidden">
+    <div class="absolute inset-0 silk-pattern opacity-40 pointer-events-none" aria-hidden="true"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+
+        <!-- Brend va qisqacha tavsif -->
+        <div class="md:col-span-5 space-y-4">
+          <a href="#bosh-sahifa" class="inline-flex items-center gap-3 group">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-silk-teal to-silk-sapphire flex items-center justify-center shadow-md ring-1 ring-silk-gold/40">
+              <svg class="w-6 h-6 text-silk-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2.5C9.2 5.2 6 8.3 6 12.2V19h12v-6.8C18 8.3 14.8 5.2 12 2.5z" />
+                <path d="M9.5 19v-3.5a2.5 2.5 0 0 1 5 0V19" />
+                <path d="M4 19h16" />
+                <circle cx="12" cy="9" r="1.2" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="flex flex-col leading-tight">
+              <span class="font-serif text-2xl font-bold text-white">
+                Go <span class="text-silk-gold">Uzbekistan</span>
+              </span>
+              <span data-i18n="brandSubtitle" class="text-[10px] uppercase tracking-[0.22em] text-silk-goldLight/80 font-medium">
+                Silk Road Travel
+              </span>
+            </div>
+          </a>
+          <p data-i18n="footerDesc" class="text-sm text-slate-300/90 leading-relaxed max-w-sm">
+            O'zbekistonning afsonaviy shaharlari — Samarqand, Buxoro, Xiva va Farg'ona vodiysiga 2 kunlik eksklyuziv turlar va individual sayohatlar tashkilotchisi.
+          </p>
+        </div>
+
+        <!-- Tezkor havolalar -->
+        <div class="md:col-span-3">
+          <h3 data-i18n="footerLinksTitle" class="font-serif text-base font-bold text-white mb-4">Tezkor havolalar</h3>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li><a href="#bosh-sahifa" data-i18n="navHome" class="hover:text-silk-gold transition-colors">Bosh sahifa</a></li>
+            <li><a href="#kafolatlar" data-i18n="navGuarantees" class="hover:text-silk-gold transition-colors">Kafolatlar</a></li>
+            <li><a href="#turlar" data-i18n="footerToursLink" class="hover:text-silk-gold transition-colors">2 Kunlik Turlar</a></li>
+            <li><a href="#transport" data-i18n="transportBadge" class="hover:text-silk-gold transition-colors">Transport va Qulayliklar</a></li>
+            <li><a href="#boglanish" data-i18n="footerBookLink" class="hover:text-silk-gold transition-colors">Bron qilish</a></li>
+          </ul>
+        </div>
+
+        <!-- 24/7 Aloqa ma'lumotlari -->
+        <div class="md:col-span-4">
+          <h3 data-i18n="footerContactTitle" class="font-serif text-base font-bold text-white mb-4">24/7 Aloqa markazi</h3>
+          <ul class="space-y-3 text-sm text-slate-300">
+            <li class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-white/10 text-silk-gold flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+              </span>
+              <a href="tel:+998901234567" dir="ltr" class="hover:text-silk-gold transition-colors">+998 (90) 123-45-67</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-white/10 text-silk-gold flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                </svg>
+              </span>
+              <a href="mailto:info@gouzbekistan.uz" dir="ltr" class="hover:text-silk-gold transition-colors">info@gouzbekistan.uz</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-white/10 text-[#25D366] flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375a9.928 9.928 0 004.75 1.219c5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.328-5.109-4.438-5.266-4.641-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391h.594c.188 0 .453-.078.703.531.266.641.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.141.688-.078.188-.219.797-.938 1.016-1.266.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+                </svg>
+              </span>
+              <a id="footer-whatsapp-link" href="https://wa.me/998901234567" target="_blank" rel="noopener noreferrer" class="hover:text-silk-gold transition-colors">
+                <span data-i18n="footerWhatsappLabel">WhatsApp orqali 24/7 yozish</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p data-i18n="footerCopyright">© 2026 Go Uzbekistan. Barcha huquqlar himoyalangan.</p>
+        <p data-i18n="footerTagline">Toshkent, O'zbekiston • Buyuk Ipak Yo'li Sayohatlari</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== DOIMIY SUZUVCHI WHATSAPP TUGMASI ===================== -->
+  <a
+    id="floating-whatsapp-btn"
+    href="https://wa.me/998901234567"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp orqali murojaat"
+    class="fixed bottom-5 end-5 z-40 group flex items-center gap-2.5 pl-3.5 pr-4 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 hover:-translate-y-1 ring-2 ring-white/80"
+  >
+    <span class="relative flex h-6 w-6 items-center justify-center">
+      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-35"></span>
+      <svg class="relative w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375a9.928 9.928 0 004.75 1.219c5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.328-5.109-4.438-5.266-4.641-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391h.594c.188 0 .453-.078.703.531.266.641.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.141.688-.078.188-.219.797-.938 1.016-1.266.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+      </svg>
+    </span>
+    <span data-i18n="floatingWhatsappLabel" class="hidden sm:inline text-xs font-bold tracking-wide">WhatsApp</span>
+  </a>
+
+  <!-- ===================== TUR TAFSILOTLARI MODAL OYNASI (ITINERARY MODAL) ===================== -->
+  <div
+    id="tour-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-slate-950/70 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tour-modal-title"
+  >
+    <div
+      id="tour-modal-panel"
+      class="bg-white rounded-2xl sm:rounded-3xl max-w-3xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl border border-silk-gold/35"
+    >
+      <!-- Modal Yuqori Rasm va Sarlavha Qismi -->
+      <div class="relative h-48 sm:h-56 shrink-0 bg-gradient-to-br from-silk-sapphireDark to-silk-tealDark">
+        <img
+          id="tour-modal-image"
+          src=""
+          alt=""
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-slate-950/25"></div>
+
+        <button
+          type="button"
+          id="close-tour-modal"
+          class="absolute top-4 end-4 w-10 h-10 rounded-full bg-slate-950/60 hover:bg-slate-950/85 text-white flex items-center justify-center backdrop-blur-md border border-white/20 transition-colors"
+          aria-label="Modal oynani yopish"
+        >
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+
+        <div class="absolute bottom-4 start-5 end-5 sm:start-7 sm:end-7 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span id="tour-modal-destination" class="px-2.5 py-0.5 rounded-full bg-silk-gold text-slate-950 text-xs font-bold uppercase tracking-wider"></span>
+              <span id="tour-modal-duration" class="px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-md text-white text-xs font-medium border border-white/20"></span>
+              <span id="tour-modal-rating" class="px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-md text-white text-xs font-semibold"></span>
+              <span data-i18n="noPrepayShort" class="px-2.5 py-0.5 rounded-full bg-emerald-500/90 text-white text-xs font-bold">
+                0% Oldindan to'lov
+              </span>
+            </div>
+            <h2 id="tour-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-white leading-tight"></h2>
+          </div>
+          <div id="tour-modal-price-top" class="shrink-0"></div>
+        </div>
+      </div>
+
+      <!-- Modal Ichki Aylanadigan Kontent -->
+      <div class="overflow-y-auto p-5 sm:p-7 space-y-7 flex-1 bg-silk-bg/40">
+        <!-- Oldindan to'lovsiz eslatma + tavsif -->
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span data-i18n="noPrepayBadge">Oldindan to'lovsiz (0% Prepayment)</span>
+          </div>
+          <p id="tour-modal-description" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+        </div>
+
+        <!-- Soatbay Dastur (1-kun va 2-kun) -->
+        <div>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <svg class="w-5 h-5 text-silk-teal shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span data-i18n="modalItineraryTitle">Soatbay Sayohat Dasturi</span>
+          </h3>
+          <div id="tour-modal-itinerary" class="space-y-5"></div>
+        </div>
+
+        <!-- Narxga kiritilgan / kiritilmagan xizmatlar -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+          <div class="bg-white rounded-2xl p-5 border border-emerald-200/80 shadow-sm">
+            <h4 class="font-serif text-base font-bold text-slate-900 mb-3 flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold">✓</span>
+              <span data-i18n="modalIncludedTitle">Narxga kiritilgan</span>
+            </h4>
+            <ul id="tour-modal-included" class="space-y-2 text-xs sm:text-sm text-slate-600"></ul>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm">
+            <h4 class="font-serif text-base font-bold text-slate-900 mb-3 flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-xs font-bold">✕</span>
+              <span data-i18n="modalExcludedTitle">Narxga kiritilmagan</span>
+            </h4>
+            <ul id="tour-modal-excluded" class="space-y-2 text-xs sm:text-sm text-slate-600"></ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Pastki CTA Paneli -->
+      <div class="px-5 py-4 sm:px-7 bg-white border-t border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-3 shrink-0">
+        <div class="flex items-center gap-3 justify-between lg:justify-start">
+          <span data-i18n="modalTourStatusLabel" class="text-xs font-medium text-slate-500">Tur holati:</span>
+          <div id="tour-modal-price-bottom"></div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a
+            id="modal-whatsapp-btn"
+            href="https://wa.me/998901234567"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold text-xs sm:text-sm shadow-sm transition-all"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375a9.928 9.928 0 004.75 1.219c5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.328-5.109-4.438-5.266-4.641-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391h.594c.188 0 .453-.078.703.531.266.641.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.141.688-.078.188-.219.797-.938 1.016-1.266.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+            </svg>
+            <span data-i18n="whatsappWriteBtn">WhatsApp orqali yozish</span>
+          </a>
+
+          <a
+            id="modal-email-btn"
+            href="mailto:info@gouzbekistan.uz"
+            class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs sm:text-sm transition-all"
+          >
+            <svg class="w-4 h-4 text-silk-teal shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+            </svg>
+            <span data-i18n="emailBtn">Email orqali murojaat</span>
+          </a>
+
+          <button
+            type="button"
+            id="book-this-tour-btn"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-silk-teal to-silk-sapphire hover:from-silk-tealDark hover:to-silk-sapphireDark text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all"
+          >
+            <span data-i18n="modalBookBtn">Shu turni bron qilish</span>
+            <svg class="w-4 h-4 text-silk-gold shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== VANILLA JAVASCRIPT (i18n + RTL + Dinamik Turlar) ===================== -->
+  <script>
+    (function () {
+      const WHATSAPP_NUMBER = '998901234567';
+      const CONTACT_EMAIL = 'info@gouzbekistan.uz';
+      const LANG_STORAGE_KEY = 'goUzbekistanLang';
+
+      // 1. Uch tilli tarjima lug'ati (UZ / EN / AR)
+      const I18N = {
+        uz: {
+          pageTitle: "Go Uzbekistan — O'zbekiston Bo'ylab Unutilmas Sayohatlar",
+          pageDesc: "Ipak yo'lining afsonaviy shaharlariga 2 kunlik eksklyuziv turlar va individual marshrutlar.",
+          brandSubtitle: "Silk Road Travel",
+          langLabel: "Til",
+          navHome: "Bosh sahifa",
+          navTours: "Turlar",
+          navGuarantees: "Kafolatlar",
+          navAbout: "Biz haqimizda",
+          navContactBtn: "Bog'lanish",
+          heroBadge: "Buyuk Ipak Yo'li Merosi • Eksklyuziv Sayohatlar",
+          heroTitle1: "O'zbekiston Bo'ylab",
+          heroTitle2: "Unutilmas Sayohatlar",
+          heroSubtitle: "Ipak yo'lining afsonaviy shaharlariga 2 kunlik eksklyuziv turlar va individual marshrutlar",
+          searchDestLabel: "Yo'nalishni tanlang",
+          optAll: "Barcha yo'nalishlar",
+          citySamarkand: "Samarqand",
+          cityBukhara: "Buxoro",
+          cityKhiva: "Xiva",
+          cityFergana: "Farg'ona vodiysi",
+          searchDurLabel: "Davomiyligi",
+          opt2Days: "2 kunlik turlar",
+          searchBtn: "Turlarni qidirish",
+          popularLabel: "Ommabop:",
+          trustRating: "4.9/5 Sayohatchilar bahosi",
+          trustPrepay: "0% Oldindan to'lovsiz bron",
+          trustSupport: "24/7 Qo'llab-quvvatlash",
+          guaranteesBadge: "Ishonch va Qulaylik",
+          guaranteesHeadingPrefix: "Nega Aynan",
+          guaranteesSubtitle: "Har bir sayohatingiz xavfsiz, qulay va unutilmas o'tishi uchun biz eng yuqori xizmat kafolatlarini taqdim etamiz.",
+          g1Title: "Bepul bekor qilish",
+          g1Desc: "Rejalar o'zgarsa, sayohatni jarimasiz bekor qilish imkoniyati.",
+          g2Title: "Hozir bron qilib, keyin to'lash",
+          g2Desc: "Joyni oldindan band qiling, to'lovni keyinroq amalga oshiring.",
+          g3Title: "24/7 Qo'llab-quvvatlash",
+          g3Desc: "Sayohat davomida kechayu kunduz doimiy aloqa va yordam.",
+          g4Title: "Individual marshrutlar",
+          g4Desc: "Sizning xohish va sur'atingizga moslashtirilgan maxsus dasturlar.",
+          toursBadge: "Eksklyuziv Yo'nalishlar",
+          toursHeading: "Eng Mashhur 2 Kunlik Turlar",
+          toursSubtitle: "O'zbekistonning yuragi bo'lgan qadimiy shaharlarga qulay transport, tajribali gidlar va eng sara marshrutlar bilan sayohat qiling.",
+          resetFilter: "Barchasini ko'rsatish",
+          countAll: "{n} ta saralangan yo'nalish",
+          countFiltered: "{city}: {n} ta tur",
+          noToursTitle: "Tanlangan yo'nalish bo'yicha turlar topilmadi",
+          noToursDesc: "Barcha turlarni ko'rish uchun filtrni tozalang.",
+          perPerson: "/ kishi",
+          detailsBtn: "Batafsil",
+          noPrepayBadge: "Oldindan to'lovsiz (0% Prepayment)",
+          noPrepayShort: "0% Oldindan to'lov",
+          noCardRequired: "Bank kartasi talab qilinmaydi",
+          transportBadge: "Transport va Qulayliklar",
+          transportHeading: "Manzilga Qulay va Tezkor Yetib Boring",
+          transportSubtitle: "Toshkentdan Samarqand, Buxoro, Xiva va Farg'ona vodiysigacha bo'lgan barcha yo'l va transfer masalalarini biz hal qilamiz.",
+          t1Badge: "Afrosiyob & Sharq",
+          t1Title: "Tezyurar Poyezd Qatnovlari",
+          t1Desc: "Toshkentdan Samarqand (2 soat) va Buxoroga (3.5 soat) zamonaviy tezyurar poyezdlar hamda Xivaga qulay tungi vagonlar uchun chiptalar oldindan band qilinadi.",
+          t1Bullet1: "Ekonom, Biznes va VIP klass tanlovlari",
+          t1Bullet2: "Elektron chiptalar kafolati",
+          t2Badge: "1.5 soatda Xivada",
+          t2Title: "Ichki Aviaqatnovlar",
+          t2Desc: "Uzoq masofalarda vaqtingizni tejash uchun Toshkent – Urganch (Xiva), Buxoro va Farg'ona yo'nalishlarida to'g'ridan-to'g'ri ichki aviareyslarni tashkil qilamiz.",
+          t2Bullet1: "Qulay uchish vaqtlari bilan moslashuv",
+          t2Bullet2: "Aeroportda VIP kutib olish imkoniyati",
+          t3Badge: "Eshikdan eshikkacha",
+          t3Title: "Shaxsiy Transfer Xizmatlari",
+          t3Desc: "Vokzal va aeroportdan kutib olish, shaharlararo (jumladan Qamchiq dovoni orqali) zamonaviy konditsionerli sedan va minivenlarda xavfsiz harakatlanish.",
+          t3Bullet1: "O'zbek, rus va ingliz tilida haydovchilar",
+          t3Bullet2: "Kichik va oilaviy guruhlar uchun maxsus avtomobillar",
+          bookingBadge: "Tezkor Bron Qilish",
+          bookingHeading1: "Sayohatingizni Hozir",
+          bookingHeading2: "Rejalashtiring",
+          bookingSubtitle: "O'zingizga ma'qul turni tanlang va so'rov qoldiring. Tur-menejerlarimiz 15 daqiqa ichida siz bilan bog'lanib, barcha tafsilotlar va aniq narxni taqdim etishadi.",
+          bookingGuarantee1Title: "Oldindan to'lovsiz bron (0% Prepayment)",
+          bookingGuarantee1Desc: "Joyingizni hozir band qiling, to'lovni sayohat vaqtida yoki keyinroq amalga oshirasiz.",
+          bookingGuarantee2Title: "15 daqiqada javob",
+          bookingGuarantee2Desc: "WhatsApp, Telegram, telefon yoki Email orqali tezkor aloqa.",
+          directContactPrompt: "Yoki to'g'ridan-to'g'ri yozing:",
+          whatsappWriteBtn: "WhatsApp orqali yozish",
+          emailBtn: "Email orqali murojaat",
+          floatingWhatsappLabel: "WhatsApp",
+          formNameLabel: "Ism-familiya",
+          formNamePlaceholder: "Masalan: Azizbek Karimov",
+          formContactLabel: "Telefon raqam yoki Telegram username",
+          formContactPlaceholder: "+998 90 123 45 67 yoki @username",
+          formTourLabel: "Qaysi tur qiziqtiryapti?",
+          tourOptSamarkand: "Samarqand 2 kunlik tur",
+          tourOptBukhara: "Buxoro 2 kunlik tur",
+          tourOptKhiva: "Xiva 2 kunlik tur",
+          tourOptFergana: "Farg'ona vodiysi 2 kunlik tur",
+          formNoteLabel: "Qo'shimcha izoh (sana yoki yo'lovchilar soni)",
+          formNotePlaceholder: "Masalan: 15-may kuni 2 kishi uchun oilaviy tur rejalashtiryapmiz...",
+          formSubmitBtn: "So'rov yuborish",
+          formPrepayNote: "Oldindan to'lov talab qilinmaydi — joyingizni hozir band qiling, to'lovni sayohat vaqtida yoki keyinroq amalga oshirasiz.",
+          bookingSuccessTitle: "So'rovingiz qabul qilindi, tez orada bog'lanamiz!",
+          bookingSuccessMeta: "{name} ({contact}) — \"{tour}\" bo'yicha arizangiz ro'yxatga olindi.",
+          bookingNewBtn: "Yana so'rov yuborish",
+          footerDesc: "O'zbekistonning afsonaviy shaharlari — Samarqand, Buxoro, Xiva va Farg'ona vodiysiga 2 kunlik eksklyuziv turlar va individual sayohatlar tashkilotchisi.",
+          footerLinksTitle: "Tezkor havolalar",
+          footerToursLink: "2 Kunlik Turlar",
+          footerBookLink: "Bron qilish",
+          footerContactTitle: "24/7 Aloqa markazi",
+          footerWhatsappLabel: "WhatsApp orqali 24/7 yozish",
+          footerCopyright: "© 2026 Go Uzbekistan. Barcha huquqlar himoyalangan.",
+          footerTagline: "Toshkent, O'zbekiston • Buyuk Ipak Yo'li Sayohatlari",
+          modalItineraryTitle: "Soatbay Sayohat Dasturi",
+          modalDayPrefix: "{day}-kun",
+          modalIncludedTitle: "Narxga kiritilgan",
+          modalExcludedTitle: "Narxga kiritilmagan",
+          modalTourStatusLabel: "Tur holati:",
+          modalBookBtn: "Shu turni bron qilish",
+          waGeneralText: "Assalomu alaykum! O'zbekiston bo'ylab 2 kunlik turlar bo'yicha ma'lumot olmoqchi edim.",
+          waTourText: "Assalomu alaykum! \"{tour}\" turini oldindan to'lovsiz (0% Prepayment) bron qilmoqchiman.",
+          emailSubjectTour: "Go Uzbekistan — {tour} bo'yicha so'rov",
+          highlights: {
+            "Barcha yo'nalishlar": "Samarqand, Buxoro, Xiva va Farg'ona vodiysi bo'ylab barcha 2 kunlik eksklyuziv turlar ko'rsatilmoqda.",
+            "Samarqand": "Registon maydoni, Shohizinda va Go'ri Amir maqbarasi bo'yicha saralangan 2 kunlik tur.",
+            "Buxoro": "Poi Kalon, Ark qal'asi va Labi Hovuz bo'ylab tarixiy muhitga boy 2 kunlik eksklyuziv sayohat.",
+            "Xiva": "Ichan Qal'a ochiq osmon ostidagi muzeyi va qadimiy minoralar bo'ylab 2 kunlik unutilmas marshrut.",
+            "Farg'ona vodiysi": "Rishton kulolchiligi, Marg'ilon ipak fabrikasi va Qo'qon Xudoyorxon o'rdasiga 2 kunlik madaniy tur."
+          }
+        },
+        en: {
+          pageTitle: "Go Uzbekistan — Unforgettable Journeys Across Uzbekistan",
+          pageDesc: "Exclusive 2-day Silk Road tours and private itineraries across Samarkand, Bukhara, Khiva, and Fergana Valley.",
+          brandSubtitle: "Silk Road Travel",
+          langLabel: "Language",
+          navHome: "Home",
+          navTours: "Tours",
+          navGuarantees: "Guarantees",
+          navAbout: "About Us",
+          navContactBtn: "Contact",
+          heroBadge: "Great Silk Road Heritage • Exclusive Tours",
+          heroTitle1: "Unforgettable Journeys",
+          heroTitle2: "Across Uzbekistan",
+          heroSubtitle: "Exclusive 2-day tours and tailor-made itineraries to the legendary cities of the Silk Road",
+          searchDestLabel: "Choose Destination",
+          optAll: "All destinations",
+          citySamarkand: "Samarkand",
+          cityBukhara: "Bukhara",
+          cityKhiva: "Khiva",
+          cityFergana: "Fergana Valley",
+          searchDurLabel: "Duration",
+          opt2Days: "2-day tours",
+          searchBtn: "Search Tours",
+          popularLabel: "Popular:",
+          trustRating: "4.9/5 Traveler Rating",
+          trustPrepay: "0% Prepayment • Reserve Now",
+          trustSupport: "24/7 Live Support",
+          guaranteesBadge: "Trust & Comfort",
+          guaranteesHeadingPrefix: "Why Choose",
+          guaranteesSubtitle: "We provide flexible guarantees so every journey across Uzbekistan is safe, effortless, and unforgettable.",
+          g1Title: "Free Cancellation",
+          g1Desc: "Plans changed? Cancel your reservation without any penalty fees.",
+          g2Title: "Reserve Now, Pay Later",
+          g2Desc: "Secure your spot today with 0% prepayment and pay later.",
+          g3Title: "24/7 Support",
+          g3Desc: "Round-the-clock assistance via phone, WhatsApp, and Telegram.",
+          g4Title: "Custom Itineraries",
+          g4Desc: "Private schedules tailored to your interests and travel pace.",
+          toursBadge: "Exclusive Destinations",
+          toursHeading: "Most Popular 2-Day Tours",
+          toursSubtitle: "Explore Uzbekistan's ancient cities with comfortable transfers, expert local guides, and curated itineraries.",
+          resetFilter: "Show all tours",
+          countAll: "{n} curated tours",
+          countFiltered: "{city}: {n} tour",
+          noToursTitle: "No tours found for this destination",
+          noToursDesc: "Clear the filter to browse all available 2-day tours.",
+          perPerson: "/ person",
+          detailsBtn: "View Details",
+          noPrepayBadge: "Reserve Now (0% Prepayment)",
+          noPrepayShort: "0% Prepayment",
+          noCardRequired: "No credit card required",
+          transportBadge: "Transport & Transfers",
+          transportHeading: "Travel Fast and Comfortably",
+          transportSubtitle: "We arrange high-speed trains, domestic flights, and private transfers from Tashkent to every historic city.",
+          t1Badge: "Afrosiyob & Sharq",
+          t1Title: "High-Speed Train Connections",
+          t1Desc: "Tickets reserved in advance for modern high-speed trains to Samarkand (2h) and Bukhara (3.5h), plus comfortable overnight trains to Khiva.",
+          t1Bullet1: "Economy, Business, and VIP class options",
+          t1Bullet2: "Guaranteed e-tickets included",
+          t2Badge: "1.5h to Khiva",
+          t2Title: "Domestic Flights",
+          t2Desc: "Save valuable time with direct domestic flights connecting Tashkent with Urgench (Khiva), Bukhara, and Fergana Valley.",
+          t2Bullet1: "Flexible flight timings",
+          t2Bullet2: "Optional VIP airport meet & greet",
+          t3Badge: "Door-to-Door",
+          t3Title: "Private Transfer Services",
+          t3Desc: "Station & airport pickups plus intercity travel (including Kamchik Pass) in modern air-conditioned sedans and minivans.",
+          t3Bullet1: "English, Russian & Uzbek speaking drivers",
+          t3Bullet2: "Vehicles for solo travelers and families",
+          bookingBadge: "Quick Reservation",
+          bookingHeading1: "Plan Your Journey",
+          bookingHeading2: "Today",
+          bookingSubtitle: "Select your preferred tour and send a request. Our travel specialists will reply within 15 minutes with full details.",
+          bookingGuarantee1Title: "Reserve Now & Pay Later (0% Prepayment)",
+          bookingGuarantee1Desc: "Book your spot now with no advance payment — pay during your trip or later.",
+          bookingGuarantee2Title: "15-Minute Response",
+          bookingGuarantee2Desc: "Fast assistance via WhatsApp, Telegram, phone, or Email.",
+          directContactPrompt: "Or contact us directly:",
+          whatsappWriteBtn: "Chat on WhatsApp",
+          emailBtn: "Send Email",
+          floatingWhatsappLabel: "WhatsApp",
+          formNameLabel: "Full Name",
+          formNamePlaceholder: "e.g. Azizbek Karimov",
+          formContactLabel: "Phone Number or Telegram Username",
+          formContactPlaceholder: "+998 90 123 45 67 or @username",
+          formTourLabel: "Which tour are you interested in?",
+          tourOptSamarkand: "Samarkand 2-Day Tour",
+          tourOptBukhara: "Bukhara 2-Day Tour",
+          tourOptKhiva: "Khiva 2-Day Tour",
+          tourOptFergana: "Fergana Valley 2-Day Tour",
+          formNoteLabel: "Additional Notes (dates or travelers)",
+          formNotePlaceholder: "e.g. Planning a family trip for 2 guests on May 15...",
+          formSubmitBtn: "Send Request",
+          formPrepayNote: "No prepayment required — reserve your spot now and pay during your trip or later.",
+          bookingSuccessTitle: "Request received! We will contact you shortly.",
+          bookingSuccessMeta: "{name} ({contact}) — your request for \"{tour}\" has been registered.",
+          bookingNewBtn: "Send another request",
+          footerDesc: "Curator of exclusive 2-day tours and private journeys to Uzbekistan's legendary cities — Samarkand, Bukhara, Khiva, and Fergana Valley.",
+          footerLinksTitle: "Quick Links",
+          footerToursLink: "2-Day Tours",
+          footerBookLink: "Book Now",
+          footerContactTitle: "24/7 Support Center",
+          footerWhatsappLabel: "Message on WhatsApp 24/7",
+          footerCopyright: "© 2026 Go Uzbekistan. All rights reserved.",
+          footerTagline: "Tashkent, Uzbekistan • Great Silk Road Journeys",
+          modalItineraryTitle: "Hourly Tour Itinerary",
+          modalDayPrefix: "Day {day}",
+          modalIncludedTitle: "Included in Tour",
+          modalExcludedTitle: "Not Included",
+          modalTourStatusLabel: "Tour Status:",
+          modalBookBtn: "Reserve This Tour",
+          waGeneralText: "Hello! I would like to learn more about your 2-day tours in Uzbekistan.",
+          waTourText: "Hello! I would like to reserve \"{tour}\" with 0% prepayment.",
+          emailSubjectTour: "Go Uzbekistan — Inquiry for {tour}",
+          highlights: {
+            "Barcha yo'nalishlar": "Showing all exclusive 2-day itineraries across Samarkand, Bukhara, Khiva, and Fergana Valley.",
+            "Samarqand": "Curated 2-day tour featuring Registan Square, Shah-i-Zinda, and Gur-e-Amir Mausoleum.",
+            "Buxoro": "Historic 2-day journey through Po-i-Kalyan, Ark Fortress, and Lyabi-Hauz.",
+            "Xiva": "Unforgettable 2-day route inside the walled open-air museum of Itchan Kala.",
+            "Farg'ona vodiysi": "Cultural 2-day journey to Rishtan ceramics, Margilan silk factory, and Kokand Palace."
+          }
+        },
+        ar: {
+          pageTitle: "Go Uzbekistan — رحلات لا تُنسى عبر أوزبكستان",
+          pageDesc: "جولات حصرية لمدة يومين ومسارات خاصة في مدن طريق الحرير: سمرقند وبخارى وخيوة ووادي فرغانة.",
+          brandSubtitle: "رحلات طريق الحرير",
+          langLabel: "اللغة",
+          navHome: "الرئيسية",
+          navTours: "الجولات",
+          navGuarantees: "الضمانات",
+          navAbout: "من نحن",
+          navContactBtn: "تواصل معنا",
+          heroBadge: "تراث طريق الحرير العظيم • جولات حصرية",
+          heroTitle1: "رحلات لا تُنسى",
+          heroTitle2: "عبر أوزبكستان",
+          heroSubtitle: "جولات حصرية لمدة يومين ومسارات خاصة إلى مدن طريق الحرير الأسطورية",
+          searchDestLabel: "اختر الوجهة",
+          optAll: "جميع الوجهات",
+          citySamarkand: "سمرقند",
+          cityBukhara: "بخارى",
+          cityKhiva: "خيوة",
+          cityFergana: "وادي فرغانة",
+          searchDurLabel: "المدة",
+          opt2Days: "جولات يومين",
+          searchBtn: "البحث عن الجولات",
+          popularLabel: "الأكثر طلباً:",
+          trustRating: "تقييم المسافرين 4.9/5",
+          trustPrepay: "حجز بدون دفع مسبق 0%",
+          trustSupport: "دعم على مدار 24/7",
+          guaranteesBadge: "الثقة والراحة",
+          guaranteesHeadingPrefix: "لماذا تختار",
+          guaranteesSubtitle: "نقدم أفضل ضمانات الخدمة لتكون كل رحلة في أوزبكستان آمنة ومريحة ولا تُنسى.",
+          g1Title: "إلغاء مجاني",
+          g1Desc: "إذا تغيرت خططك، يمكنك إلغاء الحجز مجاناً دون أي رسوم إضافية.",
+          g2Title: "احجز الآن وادفع لاحقاً",
+          g2Desc: "احجز مكانك الآن بدون دفع مسبق وقم بالسداد لاحقاً.",
+          g3Title: "دعم متواصل 24/7",
+          g3Desc: "مساعدة مستمرة وتواصل مباشر طوال رحلتك ليلاً ونهاراً.",
+          g4Title: "مسارات مخصصة",
+          g4Desc: "برامج خاصة مصممة خصيصاً حسب رغبتك ووتيرة سفرك.",
+          toursBadge: "وجهات حصرية",
+          toursHeading: "أشهر جولات اليومين",
+          toursSubtitle: "اكتشف المدن التاريخية في أوزبكستان مع مواصلات مريحة ومرشدين محترفين وأفضل المسارات.",
+          resetFilter: "عرض جميع الجولات",
+          countAll: "{n} جولات مختارة",
+          countFiltered: "{city}: {n} جولة",
+          noToursTitle: "لم يتم العثور على جولات لهذه الوجهة",
+          noToursDesc: "قم بإلغاء التصفية لعرض جميع الجولات المتاحة.",
+          perPerson: "/ للشخص",
+          detailsBtn: "التفاصيل",
+          noPrepayBadge: "بدون دفع مسبق (0% Prepayment)",
+          noPrepayShort: "دفع 0% مقدماً",
+          noCardRequired: "لا يتطلب بطاقة بنكية",
+          transportBadge: "المواصلات والراحة",
+          transportHeading: "وصول سريع ومريح إلى وجهتك",
+          transportSubtitle: "نرتب قطارات سريعة ورحلات طيران داخلية وتنقلات خاصة من طشقند إلى كل مدينة تاريخية.",
+          t1Badge: "أفروسياب والشرق",
+          t1Title: "رحلات القطارات السريعة",
+          t1Desc: "حجز مسبق لتذاكر القطارات السريعة إلى سمرقند (ساعتان) وبخارى (3.5 ساعات) والقطارات المريحة إلى خيوة.",
+          t1Bullet1: "خيارات الدرجة الاقتصادية والأعمال وVIP",
+          t1Bullet2: "ضمان التذاكر الإلكترونية",
+          t2Badge: "1.5 ساعة إلى خيوة",
+          t2Title: "الرحلات الجوية الداخلية",
+          t2Desc: "وفّر وقتك عبر رحلات الطيران الداخلية المباشرة من طشقند إلى أورغنج (خيوة) وبخارى ووادي فرغانة.",
+          t2Bullet1: "توقيت رحلات مرن ومريح",
+          t2Bullet2: "إمكانية استقبال VIP في المطار",
+          t3Badge: "من الباب إلى الباب",
+          t3Title: "خدمات النقل الخاص",
+          t3Desc: "استقبال من المطار والمحطة وتنقلات بسيارات سيدان وميني فان حديثة ومكيفة مع سائقين محترفين.",
+          t3Bullet1: "سائقون يتحدثون الإنجليزية والروسية والأوزبكية",
+          t3Bullet2: "سيارات خاصة للأفراد والعائلات",
+          bookingBadge: "حجز سريع",
+          bookingHeading1: "خطط لرحلتك",
+          bookingHeading2: "الآن",
+          bookingSubtitle: "اختر الجولة المناسبة وأرسل طلبك. سيتواصل معك مستشارونا خلال 15 دقيقة بكافة التفاصيل.",
+          bookingGuarantee1Title: "حجز بدون دفع مسبق (0% Prepayment)",
+          bookingGuarantee1Desc: "احجز مكانك الآن وادفع لاحقاً أو عند بدء الرحلة.",
+          bookingGuarantee2Title: "رد خلال 15 دقيقة",
+          bookingGuarantee2Desc: "تواصل سريع عبر واتساب أو تيليغرام أو الهاتف أو البريد الإلكتروني.",
+          directContactPrompt: "أو تواصل معنا مباشرة:",
+          whatsappWriteBtn: "تواصل عبر واتساب",
+          emailBtn: "تواصل عبر البريد",
+          floatingWhatsappLabel: "واتساب",
+          formNameLabel: "الاسم الكامل",
+          formNamePlaceholder: "مثال: أحمد محمد",
+          formContactLabel: "رقم الهاتف أو معرف تيليغرام",
+          formContactPlaceholder: "+998 90 123 45 67 أو @username",
+          formTourLabel: "ما هي الجولة التي تهمك؟",
+          tourOptSamarkand: "جولة سمرقند لمدة يومين",
+          tourOptBukhara: "جولة بخارى لمدة يومين",
+          tourOptKhiva: "جولة خيوة لمدة يومين",
+          tourOptFergana: "جولة وادي فرغانة لمدة يومين",
+          formNoteLabel: "ملاحظات إضافية (التاريخ أو عدد المسافرين)",
+          formNotePlaceholder: "مثال: رحلة عائلية لشخصين في 15 مايو...",
+          formSubmitBtn: "إرسال الطلب",
+          formPrepayNote: "لا يتطلب الدفع المسبق — احجز مكانك الآن وادفع لاحقاً أو أثناء الرحلة.",
+          bookingSuccessTitle: "تم استلام طلبك بنجاح، سنتواصل معك قريباً!",
+          bookingSuccessMeta: "{name} ({contact}) — تم تسجيل طلبك لجولة \"{tour}\".",
+          bookingNewBtn: "إرسال طلب آخر",
+          footerDesc: "منظمو جولات حصرية لمدة يومين ومسارات خاصة في مدن أوزبكستان التاريخية: سمرقند وبخارى وخيوة ووادي فرغانة.",
+          footerLinksTitle: "روابط سريعة",
+          footerToursLink: "جولات اليومين",
+          footerBookLink: "احجز الآن",
+          footerContactTitle: "مركز التواصل 24/7",
+          footerWhatsappLabel: "راسلنا عبر واتساب 24/7",
+          footerCopyright: "© 2026 Go Uzbekistan. جميع الحقوق محفوظة.",
+          footerTagline: "طشقند، أوزبكستان • رحلات طريق الحرير العظيم",
+          modalItineraryTitle: "البرنامج اليومي بالساعة",
+          modalDayPrefix: "اليوم {day}",
+          modalIncludedTitle: "يشمل السعر",
+          modalExcludedTitle: "لا يشمل السعر",
+          modalTourStatusLabel: "حالة الجولة:",
+          modalBookBtn: "احجز هذه الجولة",
+          waGeneralText: "السلام عليكم! أرغب في الاستفسار عن جولات اليومين في أوزبكستان.",
+          waTourText: "السلام عليكم! أرغب في حجز \"{tour}\" بدون دفع مسبق (0% Prepayment).",
+          emailSubjectTour: "Go Uzbekistan — استفسار عن {tour}",
+          highlights: {
+            "Barcha yo'nalishlar": "عرض جميع جولات اليومين الحصرية في سمرقند وبخارى وخيوة ووادي فرغانة.",
+            "Samarqand": "جولة يومين مميزة تشمل ساحة ريجستان وضريح غور أمير ومجمع شاه زنده.",
+            "Buxoro": "رحلة تاريخية لمدة يومين عبر بوي كاليان وقلعة آرك ومجمع لابي حوض.",
+            "Xiva": "مسار ساحر لمدة يومين داخل المتحف المفتوح في قلعة إيجان قلعة.",
+            "Farg'ona vodiysi": "جولة ثقافية لمدة يومين إلى خزف ريشتان وحرير مرغلان وقصر قوقند."
+          }
+        }
+      };
+
+      // file:// rejimida fetch bloklansa ishlatiladigan 3 tilli zaxira ma'lumotlar
+      const FALLBACK_TOURS = [
+        {
+          id: 'samarqand-2-kun',
+          destination: 'Samarqand',
+          rating: 4.9,
+          image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Registan_square_Samarkand.jpg?width=1000',
+          price: { amount: null, currency: 'USD', status: { uz: 'Narxi kiritilmoqda', en: 'Price coming soon', ar: 'السعر قريباً' } },
+          translations: {
+            uz: {
+              title: 'Samarqand 2 kunlik tur',
+              destinationLabel: 'Samarqand',
+              duration: '2 kun / 1 kecha',
+              description: "Registon maydoni, Go'ri Amir maqbarasi, Shohizinda majmuasi va Konigil qog'oz ustaxonasiga unutilmas sayohat.",
+              itinerary: [
+                { day: 1, title: "1-kun: Buyuk Temuriylar poytaxti bo'ylab sayohat", schedule: [
+                  { time: '08:00', activity: "Afrosiyob poyezdida jo'nash", details: "Toshkentdan Samarqandga tezyurar poyezdda safar." },
+                  { time: '10:30', activity: "Go'ri Amir maqbarasi", details: "Amir Temur maqbarasi bilan tanishuv." },
+                  { time: '14:30', activity: 'Registon maydoni', details: "Ulug'bek, Sherdor va Tillakori madrasalari." }
+                ]},
+                { day: 2, title: '2-kun: Muqaddas qadamjolar va hunarmandchilik', schedule: [
+                  { time: '09:00', activity: "Shohizinda majmuasi", details: "Moviy koshinli maqbaralar bo'ylab sayr." },
+                  { time: '13:30', activity: "Konigil qog'oz ustaxonasi", details: "Qadimiy usulda Samarqand qog'ozi tayyorlash." }
+                ]}
+              ],
+              included: ['Tezyurar poyezd chiptalari', 'Mehmonxona va nonushta', 'Professional gid', 'Transport va kirish chiptalari'],
+              excluded: ['Tushlik va kechki ovqatlar', 'Shaxsiy xaridlar']
+            },
+            en: {
+              title: 'Samarkand 2-Day Tour',
+              destinationLabel: 'Samarkand',
+              duration: '2 days / 1 night',
+              description: 'An unforgettable journey to Registan Square, Gur-e-Amir Mausoleum, Shah-i-Zinda, and Konigil paper mill.',
+              itinerary: [
+                { day: 1, title: 'Day 1: Exploring the Timurid Capital', schedule: [
+                  { time: '08:00', activity: 'Afrosiyob high-speed train from Tashkent', details: 'Comfortable high-speed rail journey to Samarkand.' },
+                  { time: '10:30', activity: 'Gur-e-Amir Mausoleum', details: 'Guided visit to Amir Temur mausoleum.' },
+                  { time: '14:30', activity: 'Registan Square', details: 'Tour of Ulugh Beg, Sher-Dor, and Tilya-Kori Madrasahs.' }
+                ]},
+                { day: 2, title: 'Day 2: Sacred Shrines & Crafts', schedule: [
+                  { time: '09:00', activity: 'Shah-i-Zinda Ensemble', details: 'Walk along the turquoise-tiled mausoleums.' },
+                  { time: '13:30', activity: 'Konigil Paper Mill', details: 'Traditional mulberry-bark papermaking demonstration.' }
+                ]}
+              ],
+              included: ['Round-trip Afrosiyob train tickets', '1 night 4-star hotel & breakfast', 'Licensed tour guide', 'City transfers & entrance fees'],
+              excluded: ['Lunches and dinners', 'Personal expenses']
+            },
+            ar: {
+              title: 'جولة سمرقند لمدة يومين',
+              destinationLabel: 'سمرقند',
+              duration: 'يومان / ليلة واحدة',
+              description: 'رحلة لا تُنسى إلى ساحة ريجستان وضريح غور أمير ومجمع شاه زنده وورشة ورق كونيغيل.',
+              itinerary: [
+                { day: 1, title: 'اليوم الأول: استكشاف عاصمة الدولة التيمورية', schedule: [
+                  { time: '08:00', activity: 'الانطلاق بقطار أفروسياب السريع', details: 'رحلة مريحة من طشقند إلى سمرقند.' },
+                  { time: '10:30', activity: 'ضريح غور أمير', details: 'زيارة ضريح الأمير تيمور.' },
+                  { time: '14:30', activity: 'ساحة ريجستان', details: 'جولة في المدارس التاريخية الثلاث.' }
+                ]},
+                { day: 2, title: 'اليوم الثاني: الأضرحة والحرف التقليدية', schedule: [
+                  { time: '09:00', activity: 'مجمع شاه زنده', details: 'جولة بين الأضرحة الفيروزية.' },
+                  { time: '13:30', activity: 'ورشة ورق كونيغيل', details: 'مشاهدة صناعة الورق التقليدي.' }
+                ]}
+              ],
+              included: ['تذاكر قطار أفروسياب السريع', 'ليلة في فندق 4 نجوم مع الإفطار', 'مرشد سياحي محترف', 'المواصلات وتذاكر الدخول'],
+              excluded: ['وجبات الغداء والعشاء', 'المصاريف الشخصية']
+            }
+          }
+        },
+        {
+          id: 'buxoro-2-kun',
+          destination: 'Buxoro',
+          rating: 4.9,
+          image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kalyan_Minaret,_Bukhara_(%D0%9C%D0%B8%D0%BD%D0%B0%D1%80%D0%B5%D1%82_%D0%9A%D0%B0%D0%BB%D1%8F%D0%BD_%D0%B2_%D0%91%D1%83%D1%85%D0%B0%D1%80%D0%B5,_Minorai_Kalon).jpg?width=1000',
+          price: { amount: null, currency: 'USD', status: { uz: 'Narxi kiritilmoqda', en: 'Price coming soon', ar: 'السعر قريباً' } },
+          translations: {
+            uz: {
+              title: 'Buxoro 2 kunlik tur',
+              destinationLabel: 'Buxoro',
+              duration: '2 kun / 1 kecha',
+              description: "Poi Kalon ansambli, Ark qal'asi, Labi Hovuz majmuasi va Sitorai Mohi Xosa yozgi saroyi bo'ylab sayohat.",
+              itinerary: [
+                { day: 1, title: '1-kun: Buxoroyi Sharifning tarixiy markazi', schedule: [
+                  { time: '11:00', activity: 'Labi Hovuz majmuasi', details: 'Nodir Devonbegi madrasasi va qadimiy gumbazlar.' },
+                  { time: '15:00', activity: 'Poi Kalon ansambli', details: 'Masjidi Kalon, Mir Arab va Minorai Kalon.' }
+                ]},
+                { day: 2, title: "2-kun: Amirlar saroyi va me'moriy durdonalar", schedule: [
+                  { time: '09:00', activity: 'Somoniylar maqbarasi', details: "IX–X asrlarga oid g'ishtin me'morchilik." },
+                  { time: '11:00', activity: 'Sitorai Mohi Xosa', details: 'Buxoro amirlarining yozgi qarorgohi.' }
+                ]}
+              ],
+              included: ['Transfer xizmatlari', 'Mehmonxona va nonushta', 'Mahalliy gid', 'Kirish chiptalari'],
+              excluded: ['Tushlik va kechki ovqatlar', 'Shaharlararo chiptalar']
+            },
+            en: {
+              title: 'Bukhara 2-Day Tour',
+              destinationLabel: 'Bukhara',
+              duration: '2 days / 1 night',
+              description: 'Discover Po-i-Kalyan Ensemble, the Ark Fortress, Lyabi-Hauz, and Sitorai Mokhi-Khosa Summer Palace.',
+              itinerary: [
+                { day: 1, title: 'Day 1: Historic Heart of Bukhara', schedule: [
+                  { time: '11:00', activity: 'Lyabi-Hauz Ensemble', details: 'Visit Nadir Divan-Begi and ancient trading domes.' },
+                  { time: '15:00', activity: 'Po-i-Kalyan Complex', details: 'Explore Kalyan Mosque and Minaret.' }
+                ]},
+                { day: 2, title: "Day 2: Emir's Palace & Gems", schedule: [
+                  { time: '09:00', activity: 'Samanids Mausoleum', details: '9th–10th century brickwork masterpiece.' },
+                  { time: '11:00', activity: 'Sitorai Mokhi-Khosa Palace', details: 'Summer residence of Bukhara Emirs.' }
+                ]}
+              ],
+              included: ['Transfers & city transport', 'Old Town hotel & breakfast', 'Local guide', 'Monument entrance fees'],
+              excluded: ['Lunches and dinners', 'Intercity tickets']
+            },
+            ar: {
+              title: 'جولة بخارى لمدة يومين',
+              destinationLabel: 'بخارى',
+              duration: 'يومان / ليلة واحدة',
+              description: 'استكشف مجمع بوي كاليان وقلعة آرك ومجمع لابي حوض وقصر سيتوراي موخي خوسا الصيفي.',
+              itinerary: [
+                { day: 1, title: 'اليوم الأول: القلب التاريخي لبخارى', schedule: [
+                  { time: '11:00', activity: 'مجمع لابي حوض', details: 'المدارس التاريخية والأسواق المغطاة.' },
+                  { time: '15:00', activity: 'مجمع بوي كاليان', details: 'المسجد الجامع ومئذنة كاليان.' }
+                ]},
+                { day: 2, title: 'اليوم الثاني: قصر الأمير والروائع المعمارية', schedule: [
+                  { time: '09:00', activity: 'ضريح السامانيين', details: 'تحفة معمارية من القرنين التاسع والعاشر.' },
+                  { time: '11:00', activity: 'قصر سيتوراي موخي خوسا', details: 'القصر الصيفي لأمراء بخارى.' }
+                ]}
+              ],
+              included: ['الاستقبال والمواصلات', 'إقامة فندقية مع الإفطار', 'مرشد محلي', 'تذاكر الدخول'],
+              excluded: ['وجبات الغداء والعشاء', 'التذاكر بين المدن']
+            }
+          }
+        },
+        {
+          id: 'xiva-2-kun',
+          destination: 'Xiva',
+          rating: 4.8,
+          image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kalta_Minor_Khiva_2012.jpg?width=1000',
+          price: { amount: null, currency: 'USD', status: { uz: 'Narxi kiritilmoqda', en: 'Price coming soon', ar: 'السعر قريباً' } },
+          translations: {
+            uz: {
+              title: 'Xiva 2 kunlik tur',
+              destinationLabel: 'Xiva',
+              duration: '2 kun / 1 kecha',
+              description: "Ichan Qal'a qo'riqxonasi, Kalta Minor, Juma masjidi va Toshhovli saroyining ertaknamo muhiti.",
+              itinerary: [
+                { day: 1, title: "1-kun: Ochiq osmon ostidagi muzey — Ichan Qal'a", schedule: [
+                  { time: '11:30', activity: 'Kalta Minor', details: 'Xivaning feruza rangli ramziy minorasi.' },
+                  { time: '15:00', activity: "Ko'hna Ark", details: "Xiva xonlarining qadimiy qal'asi." }
+                ]},
+                { day: 2, title: "2-kun: Xorazm san'ati", schedule: [
+                  { time: '09:00', activity: 'Juma masjidi va Pahlavon Mahmud', details: "213 ta yog'och ustunli qadimiy masjid." },
+                  { time: '11:30', activity: 'Toshhovli saroyi', details: '163 xonali xon saroyi.' }
+                ]}
+              ],
+              included: ['Urganch – Xiva transfer', 'Mehmonxona va nonushta', "Ichan Qal'a chiptasi", 'Gid xizmati'],
+              excluded: ['Aviachiptalar', 'Tushlik va kechki ovqatlar']
+            },
+            en: {
+              title: 'Khiva 2-Day Tour',
+              destinationLabel: 'Khiva',
+              duration: '2 days / 1 night',
+              description: 'Immerse yourself in the fairytale world of Itchan Kala, Kalta Minor, Juma Mosque, and Tosh-Hovli Palace.',
+              itinerary: [
+                { day: 1, title: 'Day 1: Open-Air Museum of Itchan Kala', schedule: [
+                  { time: '11:30', activity: 'Kalta Minor', details: 'Iconic turquoise-glazed minaret of Khiva.' },
+                  { time: '15:00', activity: 'Kunya-Ark Citadel', details: 'Ancient royal fortress of Khiva Khans.' }
+                ]},
+                { day: 2, title: 'Day 2: Khorezmian Heritage', schedule: [
+                  { time: '09:00', activity: 'Juma Mosque', details: 'Historic mosque with 213 carved wooden columns.' },
+                  { time: '11:30', activity: 'Tosh-Hovli Palace', details: 'Ornate 163-room palace complex.' }
+                ]}
+              ],
+              included: ['Urgench – Khiva transfers', 'Hotel inside Itchan Kala & breakfast', 'Unified monument pass', 'Expert historian guide'],
+              excluded: ['Flight tickets', 'Lunches and dinners']
+            },
+            ar: {
+              title: 'جولة خيوة لمدة يومين',
+              destinationLabel: 'خيوة',
+              duration: 'يومان / ليلة واحدة',
+              description: 'عش الأجواء الأسطورية لقلعة إيجان قلعة ومئذنة كالتا مينور ومسجد الجمعة وقصر توش هوفلي.',
+              itinerary: [
+                { day: 1, title: 'اليوم الأول: المتحف المفتوح إيجان قلعة', schedule: [
+                  { time: '11:30', activity: 'مئذنة كالتا مينور', details: 'المئذنة الفيروزية الشهيرة.' },
+                  { time: '15:00', activity: 'قلعة كونيا آرك', details: 'قلعة خانات خيوة القديمة.' }
+                ]},
+                { day: 2, title: 'اليوم الثاني: التراث الخوارزمي', schedule: [
+                  { time: '09:00', activity: 'مسجد الجمعة', details: 'مسجد تاريخي يضم 213 عموداً خشبياً.' },
+                  { time: '11:30', activity: 'قصر توش هوفلي', details: 'قصر ملكي يضم 163 غرفة.' }
+                ]}
+              ],
+              included: ['نقل خاص (أورغنج – خيوة)', 'فندق داخل إيجان قلعة مع الإفطار', 'تذكرة الدخول الموحدة', 'مرشد سياحي'],
+              excluded: ['تذاكر الطيران', 'وجبات الغداء والعشاء']
+            }
+          }
+        },
+        {
+          id: 'fargona-2-kun',
+          destination: "Farg'ona vodiysi",
+          rating: 4.9,
+          image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Khud%C3%A1y%C3%A1r_Kh%C3%A1n,_Kokand_(%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%A5%D1%83%D0%B4%D0%BE%D1%8F%D1%80-%D1%85%D0%B0%D0%BD%D0%B0,_Xudoyorxon_o%CA%BBrdasi).jpg?width=1000',
+          price: { amount: null, currency: 'USD', status: { uz: 'Narxi kiritilmoqda', en: 'Price coming soon', ar: 'السعر قريباً' } },
+          translations: {
+            uz: {
+              title: "Farg'ona vodiysi 2 kunlik tur",
+              destinationLabel: "Farg'ona vodiysi",
+              duration: '2 kun / 1 kecha',
+              description: "Qo'qon Xudoyorxon o'rdasi, Rishton kulolchilik maktabi va Marg'ilon ipak fabrikasi bo'ylab madaniy marshrut.",
+              itinerary: [
+                { day: 1, title: "1-kun: Qo'qon va Rishton kulolchiligi", schedule: [
+                  { time: '11:00', activity: "Qo'qon Xudoyorxon o'rdasi", details: "Qo'qon xonligining hashamatli saroyi." },
+                  { time: '15:00', activity: 'Rishton kulolchiligi', details: 'Moviy sopol idishlar yasash jarayoni.' }
+                ]},
+                { day: 2, title: "2-kun: Marg'ilon ipakchiligi", schedule: [
+                  { time: '09:30', activity: "Yodgorlik ipak fabrikasi", details: "Atlas va adras to'qish jarayoni." },
+                  { time: '12:00', activity: 'Kumtepa bozori', details: 'Milliy matolar va hunarmandlar rastalari.' }
+                ]}
+              ],
+              included: ['Toshkent – Vodiy transport', 'Mehmonxona va nonushta', 'Ekskursiyalar va gid'],
+              excluded: ['Tushlik va kechki ovqatlar', 'Shaxsiy xaridlar']
+            },
+            en: {
+              title: 'Fergana Valley 2-Day Tour',
+              destinationLabel: 'Fergana Valley',
+              duration: '2 days / 1 night',
+              description: "Cultural route through Kokand's Khudayar Khan Palace, Rishtan ceramic masters, and Margilan silk factory.",
+              itinerary: [
+                { day: 1, title: 'Day 1: Kokand & Rishtan Ceramics', schedule: [
+                  { time: '11:00', activity: 'Khudayar Khan Palace', details: 'Colorful 19th-century palace in Kokand.' },
+                  { time: '15:00', activity: 'Rishtan Pottery Workshops', details: 'Live blue-glaze ceramic masterclass.' }
+                ]},
+                { day: 2, title: 'Day 2: Margilan Silk Heritage', schedule: [
+                  { time: '09:30', activity: 'Yodgorlik Silk Factory', details: 'Traditional hand-weaving of Ikat silk.' },
+                  { time: '12:00', activity: 'Kumtepa Bazaar', details: 'Vibrant local textile market.' }
+                ]}
+              ],
+              included: ['Tashkent – Fergana round-trip transport', 'Hotel & breakfast', 'Guide & entrance fees'],
+              excluded: ['Lunches and dinners', 'Personal shopping']
+            },
+            ar: {
+              title: 'جولة وادي فرغانة لمدة يومين',
+              destinationLabel: 'وادي فرغانة',
+              duration: 'يومان / ليلة واحدة',
+              description: 'مسار ثقافي يجمع قصر خودايار خان في قوقند، وخزف ريشتان، ومصنع الحرير في مرغلان.',
+              itinerary: [
+                { day: 1, title: 'اليوم الأول: قوقند وخزف ريشتان', schedule: [
+                  { time: '11:00', activity: 'قصر خودايار خان', details: 'القصر الملون لخانات قوقند.' },
+                  { time: '15:00', activity: 'ورش خزف ريشتان', details: 'عرض حي لصناعة الفخار الفيروزي.' }
+                ]},
+                { day: 2, title: 'اليوم الثاني: حرير مرغلان', schedule: [
+                  { time: '09:30', activity: 'مصنع يودغورليك للحرير', details: 'مشاهدة النسج اليدوي لأقمشة الأطلس.' },
+                  { time: '12:00', activity: 'سوق كومتبا', details: 'أسواق الحرفيين والمنسوجات التقليدية.' }
+                ]}
+              ],
+              included: ['نقل مريح من وإلى طشقند', 'فندق مع الإفطار', 'المرشد وتذاكر الدخول'],
+              excluded: ['وجبات الغداء والعشاء', 'المصاريف الشخصية']
+            }
+          }
+        }
+      ];
+
+      // DOM elementlari
+      const menuToggleBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconHamburger = document.getElementById('icon-hamburger');
+      const iconClose = document.getElementById('icon-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      const header = document.getElementById('main-header');
+      const brandTitle = document.getElementById('brand-title');
+      const brandSubtitle = document.getElementById('brand-subtitle');
+      const desktopNavLinks = document.querySelectorAll('.nav-link');
+      const langSwitcherDesktop = document.getElementById('lang-switcher-desktop');
+      const langButtonsDesktop = document.querySelectorAll('.lang-btn');
+      const langButtonsMobile = document.querySelectorAll('.lang-btn-mobile');
+
+      const searchForm = document.getElementById('tour-search-form');
+      const destinationSelect = document.getElementById('destination-select');
+      const durationSelect = document.getElementById('duration-select');
+      const resultBox = document.getElementById('search-result-box');
+      const resultTitle = document.getElementById('result-title');
+      const resultDescription = document.getElementById('result-description');
+      const closeResultBtn = document.getElementById('close-result-btn');
+      const quickCityBtns = document.querySelectorAll('.quick-city-btn');
+      const toursGrid = document.getElementById('tours-grid');
+      const toursCountText = document.getElementById('tours-count-text');
+      const resetFilterBtn = document.getElementById('reset-filter-btn');
+
+      const tourModal = document.getElementById('tour-modal');
+      const closeTourModalBtn = document.getElementById('close-tour-modal');
+      const tourModalImage = document.getElementById('tour-modal-image');
+      const tourModalDestination = document.getElementById('tour-modal-destination');
+      const tourModalDuration = document.getElementById('tour-modal-duration');
+      const tourModalRating = document.getElementById('tour-modal-rating');
+      const tourModalTitle = document.getElementById('tour-modal-title');
+      const tourModalDescription = document.getElementById('tour-modal-description');
+      const tourModalPriceTop = document.getElementById('tour-modal-price-top');
+      const tourModalPriceBottom = document.getElementById('tour-modal-price-bottom');
+      const tourModalItinerary = document.getElementById('tour-modal-itinerary');
+      const tourModalIncluded = document.getElementById('tour-modal-included');
+      const tourModalExcluded = document.getElementById('tour-modal-excluded');
+      const bookThisTourBtn = document.getElementById('book-this-tour-btn');
+      const modalWhatsappBtn = document.getElementById('modal-whatsapp-btn');
+      const modalEmailBtn = document.getElementById('modal-email-btn');
+
+      const openDesktopBtn = document.getElementById('contact-btn-desktop');
+      const openMobileBtn = document.getElementById('contact-btn-mobile');
+      const bookingSection = document.getElementById('boglanish');
+      const bookingForm = document.getElementById('booking-form');
+      const bookingNameInput = document.getElementById('booking-name');
+      const bookingContactInput = document.getElementById('booking-contact');
+      const bookingTourSelect = document.getElementById('booking-tour');
+      const bookingNoteInput = document.getElementById('booking-note');
+      const bookingSuccess = document.getElementById('booking-success');
+      const bookingSuccessMeta = document.getElementById('booking-success-meta');
+      const newBookingBtn = document.getElementById('new-booking-btn');
+      const bookingWhatsappBtn = document.getElementById('booking-whatsapp-btn');
+      const bookingEmailBtn = document.getElementById('booking-email-btn');
+      const floatingWhatsappBtn = document.getElementById('floating-whatsapp-btn');
+      const footerWhatsappLink = document.getElementById('footer-whatsapp-link');
+
+      let currentLang = 'uz';
+      let allTours = [];
+      let currentFilterCity = "Barcha yo'nalishlar";
+      let activeModalTour = null;
+
+      function t(key, vars = {}) {
+        const dict = I18N[currentLang] || I18N.uz;
+        let text = dict[key] ?? I18N.uz[key] ?? key;
+        Object.entries(vars).forEach(([k, v]) => {
+          text = text.replace(`{${k}}`, String(v));
+        });
+        return text;
+      }
+
+      function escapeHtml(value) {
+        return String(value ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getLocalizedTour(tour) {
+        const loc = (tour.translations && (tour.translations[currentLang] || tour.translations.uz)) || {};
+        return {
+          ...tour,
+          title: loc.title || tour.title || '',
+          destinationLabel: loc.destinationLabel || tour.destination || '',
+          duration: loc.duration || tour.duration || '2 kun / 1 kecha',
+          description: loc.description || tour.description || '',
+          itinerary: loc.itinerary || tour.itinerary || [],
+          included: loc.included || tour.included || [],
+          excluded: loc.excluded || tour.excluded || []
+        };
+      }
+
+      function buildWhatsAppUrl(message) {
+        return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      }
+
+      function buildMailtoUrl(subject, body = '') {
+        const params = new URLSearchParams();
+        if (subject) params.set('subject', subject);
+        if (body) params.set('body', body);
+        return `mailto:${CONTACT_EMAIL}?${params.toString()}`;
+      }
+
+      function updateDirectContactLinks() {
+        const generalWaUrl = buildWhatsAppUrl(t('waGeneralText'));
+        floatingWhatsappBtn.href = generalWaUrl;
+        footerWhatsappLink.href = generalWaUrl;
+
+        const selectedTourLabel =
+          bookingTourSelect.options[bookingTourSelect.selectedIndex]?.text || bookingTourSelect.value;
+        const bookingWaMsg = t('waTourText', { tour: selectedTourLabel });
+        bookingWhatsappBtn.href = buildWhatsAppUrl(bookingWaMsg);
+        bookingEmailBtn.href = buildMailtoUrl(t('emailSubjectTour', { tour: selectedTourLabel }));
+      }
+
+      // 2. Mobil menyu boshqaruvi
+      function setMobileMenuState(isOpen) {
+        mobileMenu.classList.toggle('hidden', !isOpen);
+        iconHamburger.classList.toggle('hidden', isOpen);
+        iconClose.classList.toggle('hidden', !isOpen);
+        menuToggleBtn.setAttribute('aria-expanded', String(isOpen));
+      }
+
+      menuToggleBtn.addEventListener('click', () => {
+        const isCurrentlyOpen = !mobileMenu.classList.contains('hidden');
+        setMobileMenuState(!isCurrentlyOpen);
+      });
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', () => setMobileMenuState(false));
+      });
+
+      // 3. Scroll holatida Header uslubi
+      function updateLangButtonStyles(scrolled) {
+        langSwitcherDesktop.classList.toggle('bg-white/15', !scrolled);
+        langSwitcherDesktop.classList.toggle('border-white/25', !scrolled);
+        langSwitcherDesktop.classList.toggle('bg-slate-200/80', scrolled);
+        langSwitcherDesktop.classList.toggle('border-slate-300', scrolled);
+
+        langButtonsDesktop.forEach((btn) => {
+          const active = btn.dataset.lang === currentLang;
+          btn.classList.remove(
+            'bg-silk-gold', 'text-slate-950', 'shadow-sm',
+            'text-white/85', 'hover:text-white', 'text-slate-700', 'hover:text-slate-950'
+          );
+          if (active) {
+            btn.classList.add('bg-silk-gold', 'text-slate-950', 'shadow-sm');
+          } else if (scrolled) {
+            btn.classList.add('text-slate-700', 'hover:text-slate-950');
+          } else {
+            btn.classList.add('text-white/85', 'hover:text-white');
+          }
+        });
+
+        langButtonsMobile.forEach((btn) => {
+          const active = btn.dataset.lang === currentLang;
+          btn.classList.toggle('bg-silk-teal', active);
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('text-slate-600', !active);
+          btn.classList.toggle('hover:bg-slate-200', !active);
+        });
+      }
+
+      function updateHeaderOnScroll() {
+        const scrolled = window.scrollY > 8;
+        header.classList.toggle('header-scrolled', scrolled);
+        header.classList.toggle('bg-gradient-to-b', !scrolled);
+        header.classList.toggle('from-slate-950/60', !scrolled);
+        header.classList.toggle('to-transparent', !scrolled);
+
+        if (scrolled) {
+          brandTitle.classList.remove('text-white');
+          brandTitle.classList.add('text-slate-900');
+          brandSubtitle.classList.remove('text-white/75');
+          brandSubtitle.classList.add('text-silk-teal');
+          menuToggleBtn.classList.remove('text-white', 'hover:bg-white/15');
+          menuToggleBtn.classList.add('text-slate-800', 'hover:bg-slate-200/70');
+          desktopNavLinks.forEach((link) => {
+            link.classList.remove('text-white/95', 'text-white/90');
+            link.classList.add('text-slate-700');
+          });
+        } else {
+          brandTitle.classList.add('text-white');
+          brandTitle.classList.remove('text-slate-900');
+          brandSubtitle.classList.add('text-white/75');
+          brandSubtitle.classList.remove('text-silk-teal');
+          menuToggleBtn.classList.add('text-white', 'hover:bg-white/15');
+          menuToggleBtn.classList.remove('text-slate-800', 'hover:bg-slate-200/70');
+          desktopNavLinks.forEach((link) => {
+            link.classList.add('text-white/90');
+            link.classList.remove('text-slate-700');
+          });
+        }
+
+        updateLangButtonStyles(scrolled);
+      }
+
+      window.addEventListener('scroll', updateHeaderOnScroll, { passive: true });
+
+      // 4. Narx va Kartochka shabloni
+      function renderPriceBadge(price) {
+        if (price && typeof price.amount === 'number' && !Number.isNaN(price.amount)) {
+          const formatted =
+            price.currency === 'USD' || !price.currency
+              ? `$${price.amount}`
+              : `${price.amount} ${escapeHtml(price.currency)}`;
+
+          return `
+            <span class="inline-flex items-baseline gap-1 px-3 py-1.5 rounded-lg bg-silk-teal/10 text-silk-tealDark border border-silk-teal/25 text-sm font-bold">
+              ${formatted}
+              <span class="text-[11px] font-medium text-slate-500">${escapeHtml(t('perPerson'))}</span>
+            </span>
+          `;
+        }
+
+        let statusText = 'Narxi kiritilmoqda';
+        if (price && price.status) {
+          statusText =
+            typeof price.status === 'object'
+              ? price.status[currentLang] || price.status.uz || statusText
+              : price.status;
+        }
+
+        return `
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-silk-gold/15 text-silk-goldDark border border-silk-gold/30 text-xs font-semibold">
+            <span class="w-1.5 h-1.5 rounded-full bg-silk-gold shrink-0"></span>
+            ${escapeHtml(statusText)}
+          </span>
+        `;
+      }
+
+      function createTourCardHTML(rawTour) {
+        const tour = getLocalizedTour(rawTour);
+        const rating = typeof tour.rating === 'number' ? tour.rating.toFixed(1) : escapeHtml(tour.rating);
+        return `
+          <article
+            data-city="${escapeHtml(tour.destination)}"
+            data-tour-id="${escapeHtml(tour.id)}"
+            class="tour-card group flex flex-col bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-card-elevated hover:border-silk-gold/50 transition-all duration-300 hover:-translate-y-1.5"
+          >
+            <div class="relative h-52 overflow-hidden bg-gradient-to-br from-silk-sapphireDark to-silk-tealDark">
+              <img
+                src="${escapeHtml(tour.image)}"
+                alt="${escapeHtml(tour.title)}"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-transparent to-slate-950/20"></div>
+              <span class="absolute top-3.5 start-3.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 backdrop-blur-md text-white text-xs font-semibold border border-silk-gold/40">
+                <svg class="w-3.5 h-3.5 text-silk-gold shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                ${escapeHtml(tour.duration)}
+              </span>
+              <span class="absolute top-3.5 end-3.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-600/90 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-200"></span>
+                ${escapeHtml(t('noPrepayShort'))}
+              </span>
+              <div class="absolute bottom-3 start-3.5 end-3.5 flex items-center justify-between text-white">
+                <span class="text-xs font-medium uppercase tracking-wider text-silk-goldLight">${escapeHtml(tour.destinationLabel)}</span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white/15 backdrop-blur-md text-xs font-semibold">
+                  ${rating} <span class="text-silk-gold">★</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-col flex-1 p-5 sm:p-6">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-serif text-lg font-bold text-slate-900 group-hover:text-silk-teal transition-colors">
+                  ${escapeHtml(tour.title)}
+                </h3>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">
+                ${escapeHtml(tour.description)}
+              </p>
+
+              <div class="mt-4">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold">
+                  ✓ ${escapeHtml(t('noPrepayBadge'))}
+                </span>
+              </div>
+
+              <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                ${renderPriceBadge(tour.price)}
+                <button
+                  type="button"
+                  data-tour-id="${escapeHtml(tour.id)}"
+                  class="tour-details-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-silk-teal to-silk-sapphire hover:from-silk-tealDark hover:to-silk-sapphireDark text-white text-xs sm:text-sm font-semibold shadow-sm hover:shadow-md transition-all"
+                >
+                  ${escapeHtml(t('detailsBtn'))}
+                  <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      function getLocalizedCityName(cityKey) {
+        const map = {
+          "Barcha yo'nalishlar": t('optAll'),
+          "Samarqand": t('citySamarkand'),
+          "Buxoro": t('cityBukhara'),
+          "Xiva": t('cityKhiva'),
+          "Farg'ona vodiysi": t('cityFergana')
+        };
+        return map[cityKey] || cityKey;
+      }
+
+      function renderTours(filterCity = "Barcha yo'nalishlar") {
+        currentFilterCity = filterCity;
+        const isAll = filterCity === "Barcha yo'nalishlar";
+
+        const filteredTours = isAll
+          ? allTours
+          : allTours.filter((tour) => tour.destination === filterCity);
+
+        if (filteredTours.length === 0) {
+          toursGrid.innerHTML = `
+            <div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center">
+              <p class="font-serif text-lg font-semibold text-slate-900">${escapeHtml(t('noToursTitle'))}</p>
+              <p class="text-sm text-slate-600 mt-1">${escapeHtml(t('noToursDesc'))}</p>
+            </div>
+          `;
+        } else {
+          toursGrid.innerHTML = filteredTours.map(createTourCardHTML).join('');
+        }
+
+        if (isAll) {
+          toursCountText.textContent = t('countAll', { n: filteredTours.length });
+          resetFilterBtn.classList.add('hidden');
+          resetFilterBtn.classList.remove('inline-flex');
+        } else {
+          toursCountText.textContent = t('countFiltered', {
+            city: getLocalizedCityName(filterCity),
+            n: filteredTours.length
+          });
+          resetFilterBtn.classList.remove('hidden');
+          resetFilterBtn.classList.add('inline-flex');
+        }
+      }
+
+      // 5. Tilni qo'llash (UZ / EN / AR + RTL/LTR)
+      function applyLanguage(lang) {
+        if (!I18N[lang]) lang = 'uz';
+        currentLang = lang;
+
+        try {
+          localStorage.setItem(LANG_STORAGE_KEY, lang);
+        } catch (e) {
+          // storage bloklansa e'tiborsiz qoldiramiz
+        }
+
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+        document.title = t('pageTitle');
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) metaDesc.setAttribute('content', t('pageDesc'));
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (key) el.textContent = t(key);
+        });
+
+        // Input placeholderlarini yangilash
+        bookingNameInput.placeholder = t('formNamePlaceholder');
+        bookingContactInput.placeholder = t('formContactPlaceholder');
+        bookingNoteInput.placeholder = t('formNotePlaceholder');
+
+        updateHeaderOnScroll();
+        updateDirectContactLinks();
+
+        if (allTours.length > 0) {
+          renderTours(currentFilterCity);
+        }
+
+        // Agar qidiruv natija oynasi ochiq bo'lsa, matnini ham yangilaymiz
+        if (!resultBox.classList.contains('hidden')) {
+          const selectedCity = destinationSelect.value;
+          resultTitle.textContent = `${getLocalizedCityName(selectedCity)} • ${t('opt2Days')}`;
+          const highlights = I18N[currentLang].highlights || {};
+          resultDescription.textContent = highlights[selectedCity] || '';
+        }
+
+        // Agar modal ochiq bo'lsa, ichidagi kontentni tanlangan tilga qayta chizamiz
+        if (activeModalTour && !tourModal.classList.contains('hidden')) {
+          openTourModal(activeModalTour);
+        }
+      }
+
+      document.querySelectorAll('.lang-btn, .lang-btn-mobile').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          applyLanguage(btn.dataset.lang);
+        });
+      });
+
+      // 6. tours.json ni yuklash
+      async function loadTours() {
+        try {
+          const response = await fetch('./tours.json', { cache: 'no-store' });
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          const data = await response.json();
+          if (!Array.isArray(data) || data.length === 0) throw new Error('Invalid tours.json');
+          allTours = data;
+        } catch (err) {
+          allTours = FALLBACK_TOURS;
+        }
+
+        window.goUzbekistanData = {
+          getTours: () => allTours,
+          getTourById: (id) => allTours.find((tour) => tour.id === id) || null
+        };
+
+        renderTours(currentFilterCity);
+      }
+
+      // 7. Hero Qidiruv Filtri
+      function applySearchFilter(shouldScroll = false) {
+        const selectedCity = destinationSelect.value;
+        resultTitle.textContent = `${getLocalizedCityName(selectedCity)} • ${t('opt2Days')}`;
+        const highlights = I18N[currentLang].highlights || {};
+        resultDescription.textContent = highlights[selectedCity] || '';
+
+        resultBox.classList.remove('hidden');
+        renderTours(selectedCity);
+
+        if (shouldScroll) {
+          const toursSection = document.getElementById('turlar');
+          if (toursSection) {
+            toursSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      }
+
+      function resetSearchFilter() {
+        destinationSelect.value = "Barcha yo'nalishlar";
+        resultBox.classList.add('hidden');
+        renderTours("Barcha yo'nalishlar");
+      }
+
+      searchForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        applySearchFilter(true);
+      });
+
+      quickCityBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          destinationSelect.value = btn.dataset.city;
+          applySearchFilter(true);
+        });
+      });
+
+      closeResultBtn.addEventListener('click', resetSearchFilter);
+      resetFilterBtn.addEventListener('click', resetSearchFilter);
+
+      // 8. Tur Tafsilotlari Modal Oynasi
+      function openTourModal(rawTour) {
+        if (!rawTour) return;
+        activeModalTour = rawTour;
+        const tour = getLocalizedTour(rawTour);
+
+        tourModalImage.src = tour.image || '';
+        tourModalImage.alt = tour.title || '';
+        tourModalDestination.textContent = tour.destinationLabel || '';
+        tourModalDuration.textContent = tour.duration || '';
+        const ratingValue = typeof tour.rating === 'number' ? tour.rating.toFixed(1) : tour.rating;
+        tourModalRating.innerHTML = `${escapeHtml(ratingValue)} <span class="text-silk-gold">★</span>`;
+        tourModalTitle.textContent = tour.title || '';
+        tourModalDescription.textContent = tour.description || '';
+
+        const priceHTML = renderPriceBadge(tour.price);
+        tourModalPriceTop.innerHTML = priceHTML;
+        tourModalPriceBottom.innerHTML = priceHTML;
+
+        // Modal ichidagi WhatsApp va Email havolalari
+        modalWhatsappBtn.href = buildWhatsAppUrl(t('waTourText', { tour: tour.title }));
+        modalEmailBtn.href = buildMailtoUrl(t('emailSubjectTour', { tour: tour.title }));
+
+        const itineraryDays = Array.isArray(tour.itinerary) ? tour.itinerary : [];
+        tourModalItinerary.innerHTML = itineraryDays
+          .map((dayObj) => {
+            const scheduleItems = Array.isArray(dayObj.schedule) ? dayObj.schedule : [];
+            const itemsHTML = scheduleItems
+              .map(
+                (item) => `
+                <li class="relative ps-6 pb-4 last:pb-0 border-s-2 border-silk-teal/25 last:border-s-transparent">
+                  <span class="absolute -start-[7px] top-1 w-3 h-3 rounded-full bg-silk-gold ring-4 ring-white"></span>
+                  <div class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                    <span class="inline-block px-2 py-0.5 rounded-md bg-silk-teal/10 text-silk-tealDark text-xs font-bold">${escapeHtml(item.time)}</span>
+                    <span class="font-semibold text-slate-900 text-sm">${escapeHtml(item.activity)}</span>
+                  </div>
+                  <p class="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">${escapeHtml(item.details)}</p>
+                </li>
+              `
+              )
+              .join('');
+
+            return `
+              <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm">
+                <div class="flex items-center gap-2.5 mb-4">
+                  <span class="px-3 py-1 rounded-full bg-gradient-to-r from-silk-teal to-silk-sapphire text-white text-xs font-bold shrink-0">
+                    ${escapeHtml(t('modalDayPrefix', { day: dayObj.day }))}
+                  </span>
+                  <h4 class="font-serif text-base sm:text-lg font-bold text-slate-900">
+                    ${escapeHtml(dayObj.title)}
+                  </h4>
+                </div>
+                <ul class="ms-1.5">${itemsHTML}</ul>
+              </div>
+            `;
+          })
+          .join('');
+
+        const includedList = Array.isArray(tour.included) ? tour.included : [];
+        tourModalIncluded.innerHTML = includedList
+          .map(
+            (text) => `
+            <li class="flex items-start gap-2">
+              <span class="text-emerald-600 font-bold mt-0.5">•</span>
+              <span>${escapeHtml(text)}</span>
+            </li>
+          `
+          )
+          .join('');
+
+        const excludedList = Array.isArray(tour.excluded) ? tour.excluded : [];
+        tourModalExcluded.innerHTML = excludedList
+          .map(
+            (text) => `
+            <li class="flex items-start gap-2">
+              <span class="text-rose-500 font-bold mt-0.5">•</span>
+              <span>${escapeHtml(text)}</span>
+            </li>
+          `
+          )
+          .join('');
+
+        tourModal.classList.remove('hidden');
+        tourModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeTourModal() {
+        tourModal.classList.add('hidden');
+        tourModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      toursGrid.addEventListener('click', (event) => {
+        const btn = event.target.closest('.tour-details-btn');
+        if (!btn) return;
+        const tourId = btn.dataset.tourId;
+        const tour = window.goUzbekistanData?.getTourById(tourId) || null;
+        openTourModal(tour);
+      });
+
+      closeTourModalBtn.addEventListener('click', closeTourModal);
+      tourModal.addEventListener('click', (event) => {
+        if (event.target === tourModal) {
+          closeTourModal();
+        }
+      });
+
+      // 9. Bron qilish formasi va Header Bog'lanish tugmalari
+      function scrollToBookingForm(preselectDestination = null) {
+        setMobileMenuState(false);
+
+        if (preselectDestination) {
+          bookingTourSelect.value = preselectDestination;
+          updateDirectContactLinks();
+        }
+
+        bookingForm.classList.remove('hidden');
+        bookingSuccess.classList.add('hidden');
+
+        if (bookingSection) {
+          bookingSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(() => bookingNameInput?.focus({ preventScroll: true }), 450);
+        }
+      }
+
+      openDesktopBtn.addEventListener('click', () => scrollToBookingForm());
+      openMobileBtn.addEventListener('click', () => scrollToBookingForm());
+
+      bookThisTourBtn.addEventListener('click', () => {
+        const destination = activeModalTour?.destination || null;
+        closeTourModal();
+        scrollToBookingForm(destination);
+      });
+
+      bookingTourSelect.addEventListener('change', updateDirectContactLinks);
+
+      bookingForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const customerName = bookingNameInput.value.trim();
+        const contactInfo = bookingContactInput.value.trim();
+        const selectedTourName =
+          bookingTourSelect.options[bookingTourSelect.selectedIndex]?.text || bookingTourSelect.value;
+
+        bookingSuccessMeta.textContent = t('bookingSuccessMeta', {
+          name: customerName,
+          contact: contactInfo,
+          tour: selectedTourName
+        });
+
+        bookingForm.classList.add('hidden');
+        bookingSuccess.classList.remove('hidden');
+        bookingForm.reset();
+        updateDirectContactLinks();
+      });
+
+      newBookingBtn.addEventListener('click', () => {
+        bookingSuccess.classList.add('hidden');
+        bookingForm.classList.remove('hidden');
+        bookingNameInput.focus();
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          setMobileMenuState(false);
+          closeTourModal();
+        }
+      });
+
+      // 10. Boshlang'ich ishga tushirish
+      let savedLang = 'uz';
+      try {
+        const stored = localStorage.getItem(LANG_STORAGE_KEY);
+        if (stored && I18N[stored]) savedLang = stored;
+      } catch (e) {
+        // storage mavjud bo'lmasa sukut bo'yicha uz
+      }
+
+      applyLanguage(savedLang);
+      loadTours();
+    })();
+  </script>
+</body>
+</html>
